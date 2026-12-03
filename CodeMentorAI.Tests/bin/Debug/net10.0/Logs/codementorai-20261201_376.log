@@ -1,0 +1,16 @@
+2026-12-01 22:13:39.024 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:13:39.038 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-01 22:13:39.046 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:13:39.051 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-01 22:13:39.056 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType7`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType8`3[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], CodeMentorAI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-12-01 22:13:39.056 +05:30 [INF] Saved 1 entities to in-memory store.
+2026-12-01 22:13:39.059 +05:30 [INF] HTTP POST /api/Auth/login responded 200 in 135.5139 ms
+2026-12-01 22:13:39.064 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost/api/EmailVerification/resend - application/json; charset=utf-8 31
+2026-12-01 22:13:39.109 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-01 22:13:39.109 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:13:39.118 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:13:39.130 +05:30 [WRN] Failed to determine the https port for redirect.
+2026-12-01 22:13:39.207 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-01 22:13:39.207 +05:30 [INF] Hosting environment: Testing
+2026-12-01 22:13:39.207 +05:30 [INF] Content root path: C:\Users\gstng\Downloads\C#\WebApplication1\WebApplication1
+2026-12-01 22:13:39.269 +05:30 [INF] Application is shutting down...

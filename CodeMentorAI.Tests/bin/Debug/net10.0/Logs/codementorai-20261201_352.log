@@ -1,0 +1,43 @@
+2026-12-01 22:13:36.703 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:13:36.712 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:13:36.722 +05:30 [WRN] Failed to determine the https port for redirect.
+2026-12-01 22:13:36.731 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-01 22:13:36.731 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-01 22:13:36.732 +05:30 [INF] HTTP GET /api/v1.0/Submissions responded 401 in 9.8037 ms
+2026-12-01 22:13:36.734 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-01 22:13:36.744 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-01 22:13:36.744 +05:30 [INF] Hosting environment: Testing
+2026-12-01 22:13:36.744 +05:30 [INF] Content root path: C:\Users\gstng\Downloads\C#\WebApplication1\WebApplication1
+2026-12-01 22:13:36.746 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-01 22:13:36.747 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-01 22:13:36.747 +05:30 [INF] HTTP GET /api/v1.0/Analytics responded 401 in 9.1284 ms
+2026-12-01 22:13:36.751 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost/api/Auth/login - application/json; charset=utf-8 51
+2026-12-01 22:13:36.752 +05:30 [WRN] Failed to determine the https port for redirect.
+2026-12-01 22:13:36.758 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.AuthController.Login (CodeMentorAI)'
+2026-12-01 22:13:36.769 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(CodeMentorAI.DTOs.LoginRequest) on controller CodeMentorAI.Controllers.AuthController (CodeMentorAI).
+2026-12-01 22:13:36.773 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-12-01 22:13:36.774 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-01 22:13:36.775 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-01 22:13:36.775 +05:30 [INF] HTTP GET /api/v1.0/StudentSkills responded 401 in 3.4799 ms
+2026-12-01 22:13:36.789 +05:30 [INF] Executed action CodeMentorAI.Controllers.AuthController.Login (CodeMentorAI) in 20.0383ms
+2026-12-01 22:13:36.789 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.AuthController.Login (CodeMentorAI)'
+2026-12-01 22:13:36.789 +05:30 [INF] HTTP POST /api/Auth/login responded 400 in 37.0426 ms
+2026-12-01 22:13:36.790 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost/api/Auth/login - 400 null application/problem+json; charset=utf-8 38.7725ms
+2026-12-01 22:13:36.812 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:13:36.824 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:13:36.836 +05:30 [INF] HTTP POST /api/Auth/login responded 400 in 15.7053 ms
+2026-12-01 22:13:37.243 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:13:37.258 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:13:37.251 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType7`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType8`3[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], CodeMentorAI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-12-01 22:13:37.433 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-01 22:13:37.433 +05:30 [INF] Hosting environment: Testing
+2026-12-01 22:13:37.434 +05:30 [INF] Content root path: C:\Users\gstng\Downloads\C#\WebApplication1\WebApplication1
+2026-12-01 22:13:37.453 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType18`6[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-01 22:13:37.615 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(CodeMentorAI.DTOs.LoginRequest) on controller CodeMentorAI.Controllers.AuthController (CodeMentorAI).
+2026-12-01 22:13:37.751 +05:30 [INF] Executed action CodeMentorAI.Controllers.AuthController.Login (CodeMentorAI) in 135.8247ms
+2026-12-01 22:13:37.777 +05:30 [INF] Route matched with {action = "SubmitCode", controller = "Submissions"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SubmitCode(CodeMentorAI.DTOs.SubmissionRequest) on controller CodeMentorAI.Controllers.SubmissionsController (CodeMentorAI).
+2026-12-01 22:13:37.803 +05:30 [INF] Executed action CodeMentorAI.Controllers.SubmissionsController.SubmitCode (CodeMentorAI) in 25.6802ms
+2026-12-01 22:13:37.804 +05:30 [INF] Application is shutting down...

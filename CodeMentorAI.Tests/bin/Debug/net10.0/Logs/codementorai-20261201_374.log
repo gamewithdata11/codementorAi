@@ -1,0 +1,7 @@
+2026-12-01 22:13:38.995 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:13:39.000 +05:30 [INF] HTTP GET /api/EmailVerification/verify responded 200 in 43.8996 ms
+2026-12-01 22:13:39.008 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:13:39.062 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-01 22:13:39.062 +05:30 [INF] Hosting environment: Testing
+2026-12-01 22:13:39.062 +05:30 [INF] Content root path: C:\Users\gstng\Downloads\C#\WebApplication1\WebApplication1
+2026-12-01 22:13:39.172 +05:30 [INF] Application is shutting down...

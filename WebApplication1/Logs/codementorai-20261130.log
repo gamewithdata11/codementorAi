@@ -1,0 +1,402 @@
+2026-11-30 09:29:42.519 +05:30 [INF] CodeMentorAI Serilog test started
+2026-11-30 09:29:43.360 +05:30 [INF] CodeMentorAI application started successfully
+2026-11-30 09:29:44.405 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-11-30 09:29:45.564 +05:30 [INF] Now listening on: https://localhost:7185
+2026-11-30 09:29:45.569 +05:30 [INF] Now listening on: http://localhost:5041
+2026-11-30 09:29:45.922 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-11-30 09:29:45.925 +05:30 [INF] Hosting environment: Development
+2026-11-30 09:29:45.927 +05:30 [INF] Content root path: C:\Users\gstng\Downloads\C#\WebApplication1\WebApplication1
+2026-11-30 09:31:00.504 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/ - null null
+2026-11-30 09:31:01.023 +05:30 [INF] The file /index.html was not modified
+2026-11-30 09:31:01.057 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/index.html - 304 null text/html 589.2046ms
+2026-11-30 09:31:01.161 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/style.css - null null
+2026-11-30 09:31:01.161 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/script.js - null null
+2026-11-30 09:31:01.161 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/login.html - null null
+2026-11-30 09:31:01.161 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/_framework/aspnetcore-browser-refresh.js - null null
+2026-11-30 09:31:01.203 +05:30 [INF] The file /style.css was not modified
+2026-11-30 09:31:01.203 +05:30 [INF] The file /script.js was not modified
+2026-11-30 09:31:01.210 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/style.css - 304 null text/css 50.2341ms
+2026-11-30 09:31:01.212 +05:30 [INF] The file /login.html was not modified
+2026-11-30 09:31:01.240 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/script.js - 304 null text/javascript 78.5543ms
+2026-11-30 09:31:01.248 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/login.html - 304 null text/html 87.8011ms
+2026-11-30 09:31:01.256 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/_vs/browserLink - null null
+2026-11-30 09:31:01.261 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/_framework/aspnetcore-browser-refresh.js - 200 14929 application/javascript; charset=utf-8 101.0431ms
+2026-11-30 09:31:01.327 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/auth.js - null null
+2026-11-30 09:31:01.327 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/_framework/aspnetcore-browser-refresh.js - null null
+2026-11-30 09:31:01.334 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/_vs/browserLink - null null
+2026-11-30 09:31:01.336 +05:30 [INF] The file /auth.js was not modified
+2026-11-30 09:31:01.341 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/_framework/aspnetcore-browser-refresh.js - 200 14929 application/javascript; charset=utf-8 14.7801ms
+2026-11-30 09:31:01.348 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/auth.js - 304 null text/javascript 21.571ms
+2026-11-30 09:31:01.410 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/_vs/browserLink - 200 null text/javascript; charset=UTF-8 153.319ms
+2026-11-30 09:31:01.420 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/_vs/browserLink - 200 null text/javascript; charset=UTF-8 86.2394ms
+2026-11-30 09:31:01.468 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/favicon.ico - null null
+2026-11-30 09:31:01.748 +05:30 [INF] HTTP GET /favicon.ico responded 404 in 263.0833 ms
+2026-11-30 09:31:01.754 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/favicon.ico - 404 0 null 286.4736ms
+2026-11-30 09:31:01.769 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7185/favicon.ico, Response status code: 404
+2026-11-30 09:31:12.806 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/login.html/swagger - null null
+2026-11-30 09:31:12.825 +05:30 [INF] HTTP GET /login.html/swagger responded 404 in 2.0704 ms
+2026-11-30 09:31:12.831 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/login.html/swagger - 404 null null 25.4445ms
+2026-11-30 09:31:12.837 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7185/login.html/swagger, Response status code: 404
+2026-11-30 09:31:24.497 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/_framework/aspnetcore-browser-refresh.js - null null
+2026-11-30 09:31:24.505 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/_framework/aspnetcore-browser-refresh.js - 200 14929 application/javascript; charset=utf-8 8.4671ms
+2026-11-30 09:31:24.519 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/_vs/browserLink - null null
+2026-11-30 09:31:24.558 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/_vs/browserLink - 200 null text/javascript; charset=UTF-8 39.5219ms
+2026-11-30 09:31:24.709 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/swagger/v1/swagger.json - null null
+2026-11-30 09:31:24.787 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 78.2416ms
+2026-11-30 09:38:32.662 +05:30 [INF] CodeMentorAI Serilog test started
+2026-11-30 09:38:32.773 +05:30 [INF] CodeMentorAI application started successfully
+2026-11-30 09:38:33.110 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-11-30 09:38:33.505 +05:30 [INF] Now listening on: https://localhost:7185
+2026-11-30 09:38:33.508 +05:30 [INF] Now listening on: http://localhost:5041
+2026-11-30 09:38:33.607 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-11-30 09:38:33.611 +05:30 [INF] Hosting environment: Development
+2026-11-30 09:38:33.612 +05:30 [INF] Content root path: C:\Users\gstng\Downloads\C#\WebApplication1\WebApplication1
+2026-11-30 09:38:48.292 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/swagger/index.html - null null
+2026-11-30 09:38:48.745 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/swagger/index.html - 200 null text/html;charset=utf-8 483.3205ms
+2026-11-30 09:38:48.874 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/_vs/browserLink - null null
+2026-11-30 09:38:48.874 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/_framework/aspnetcore-browser-refresh.js - null null
+2026-11-30 09:38:48.910 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/_framework/aspnetcore-browser-refresh.js - 200 14929 application/javascript; charset=utf-8 35.5708ms
+2026-11-30 09:38:48.959 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/_vs/browserLink - 200 null text/javascript; charset=UTF-8 85.5552ms
+2026-11-30 09:38:49.024 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/swagger/v1/swagger.json - null null
+2026-11-30 09:38:49.089 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 65.5036ms
+2026-11-30 09:41:07.659 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7185/api/Auth/login - application/json 63
+2026-11-30 09:41:08.037 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.AuthController.Login (CodeMentorAI)'
+2026-11-30 09:41:08.144 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(CodeMentorAI.DTOs.LoginRequest) on controller CodeMentorAI.Controllers.AuthController (CodeMentorAI).
+2026-11-30 09:41:15.204 +05:30 [INF] Executed DbCommand (161ms) [Parameters=[@request_Email='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [s].[StudentId], [s].[CreatedAt], [s].[Email], [s].[EmailVerificationTokenExpiresAt], [s].[EmailVerificationTokenHash], [s].[FullName], [s].[IsEmailVerified], [s].[PasswordHash]
+FROM [Students] AS [s]
+WHERE [s].[Email] = @request_Email
+2026-11-30 09:41:15.631 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType7`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType8`3[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], CodeMentorAI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-11-30 09:41:15.688 +05:30 [INF] Executed action CodeMentorAI.Controllers.AuthController.Login (CodeMentorAI) in 7525.6079ms
+2026-11-30 09:41:15.691 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.AuthController.Login (CodeMentorAI)'
+2026-11-30 09:41:15.702 +05:30 [INF] HTTP POST /api/Auth/login responded 200 in 8019.1674 ms
+2026-11-30 09:41:15.724 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7185/api/Auth/login - 200 null application/json; charset=utf-8 8065.6281ms
+2026-11-30 09:42:05.152 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/api/Submissions/test - null null
+2026-11-30 09:42:05.266 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.SubmissionsController.Test (CodeMentorAI)'
+2026-11-30 09:42:05.274 +05:30 [INF] Route matched with {action = "Test", controller = "Submissions"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Test() on controller CodeMentorAI.Controllers.SubmissionsController (CodeMentorAI).
+2026-11-30 09:42:05.283 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-11-30 09:42:05.287 +05:30 [INF] Executed action CodeMentorAI.Controllers.SubmissionsController.Test (CodeMentorAI) in 8.3901ms
+2026-11-30 09:42:05.290 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.SubmissionsController.Test (CodeMentorAI)'
+2026-11-30 09:42:05.292 +05:30 [INF] HTTP GET /api/Submissions/test responded 200 in 118.9043 ms
+2026-11-30 09:42:05.294 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/api/Submissions/test - 200 null application/json; charset=utf-8 142.2341ms
+2026-11-30 09:42:14.637 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/api/v1/Submissions/test - null null
+2026-11-30 09:42:14.668 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.SubmissionsController.Test (CodeMentorAI)'
+2026-11-30 09:42:14.674 +05:30 [INF] Route matched with {action = "Test", controller = "Submissions"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Test() on controller CodeMentorAI.Controllers.SubmissionsController (CodeMentorAI).
+2026-11-30 09:42:14.690 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-11-30 09:42:14.693 +05:30 [INF] Executed action CodeMentorAI.Controllers.SubmissionsController.Test (CodeMentorAI) in 11.5233ms
+2026-11-30 09:42:14.697 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.SubmissionsController.Test (CodeMentorAI)'
+2026-11-30 09:42:14.701 +05:30 [INF] HTTP GET /api/v1/Submissions/test responded 200 in 57.6339 ms
+2026-11-30 09:42:14.705 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/api/v1/Submissions/test - 200 null application/json; charset=utf-8 68.0413ms
+2026-11-30 09:42:29.670 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/api/Submissions - null null
+2026-11-30 09:42:29.685 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.SubmissionsController.GetMySubmissions (CodeMentorAI)'
+2026-11-30 09:42:29.706 +05:30 [INF] Route matched with {action = "GetMySubmissions", controller = "Submissions"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMySubmissions() on controller CodeMentorAI.Controllers.SubmissionsController (CodeMentorAI).
+2026-11-30 09:42:29.795 +05:30 [INF] Executed DbCommand (10ms) [Parameters=[@studentId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[SubmissionId], [s].[Code], [s].[Language], [s].[Topic], [s].[SubmittedAt]
+FROM [Submissions] AS [s]
+WHERE [s].[StudentId] = @studentId
+ORDER BY [s].[SubmittedAt] DESC
+2026-11-30 09:42:29.806 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[<>f__AnonymousType19`5[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], CodeMentorAI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-11-30 09:42:29.837 +05:30 [INF] Executed action CodeMentorAI.Controllers.SubmissionsController.GetMySubmissions (CodeMentorAI) in 127.7328ms
+2026-11-30 09:42:29.841 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.SubmissionsController.GetMySubmissions (CodeMentorAI)'
+2026-11-30 09:42:29.844 +05:30 [INF] HTTP GET /api/Submissions responded 200 in 164.9652 ms
+2026-11-30 09:42:29.850 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/api/Submissions - 200 null application/json; charset=utf-8 179.5918ms
+2026-11-30 09:54:26.623 +05:30 [INF] CodeMentorAI Serilog test started
+2026-11-30 09:54:26.688 +05:30 [INF] CodeMentorAI application started successfully
+2026-11-30 09:54:26.977 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-11-30 09:54:27.560 +05:30 [INF] Now listening on: https://localhost:7185
+2026-11-30 09:54:27.563 +05:30 [INF] Now listening on: http://localhost:5041
+2026-11-30 09:54:27.884 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-11-30 09:54:27.887 +05:30 [INF] Hosting environment: Development
+2026-11-30 09:54:27.888 +05:30 [INF] Content root path: C:\Users\gstng\Downloads\C#\WebApplication1\WebApplication1
+2026-11-30 09:54:37.476 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/swagger/index.html - null null
+2026-11-30 09:54:37.975 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/swagger/index.html - 200 null text/html;charset=utf-8 526.1259ms
+2026-11-30 09:54:38.049 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/_framework/aspnetcore-browser-refresh.js - null null
+2026-11-30 09:54:38.049 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/_vs/browserLink - null null
+2026-11-30 09:54:38.072 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/_framework/aspnetcore-browser-refresh.js - 200 14929 application/javascript; charset=utf-8 23.1765ms
+2026-11-30 09:54:38.125 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/_vs/browserLink - 200 null text/javascript; charset=UTF-8 76.5947ms
+2026-11-30 09:54:38.171 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/swagger/v1/swagger.json - null null
+2026-11-30 09:54:38.245 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 73.1969ms
+2026-11-30 09:58:29.087 +05:30 [INF] CodeMentorAI Serilog test started
+2026-11-30 09:58:29.137 +05:30 [INF] CodeMentorAI application started successfully
+2026-11-30 09:58:29.382 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-11-30 09:58:29.778 +05:30 [INF] Now listening on: https://localhost:7185
+2026-11-30 09:58:29.780 +05:30 [INF] Now listening on: http://localhost:5041
+2026-11-30 09:58:30.057 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-11-30 09:58:30.072 +05:30 [INF] Hosting environment: Development
+2026-11-30 09:58:30.079 +05:30 [INF] Content root path: C:\Users\gstng\Downloads\C#\WebApplication1\WebApplication1
+2026-11-30 09:58:30.182 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/swagger/index.html - null null
+2026-11-30 09:58:30.628 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/swagger/index.html - 200 null text/html;charset=utf-8 469.201ms
+2026-11-30 09:58:30.680 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/_framework/aspnetcore-browser-refresh.js - null null
+2026-11-30 09:58:30.687 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/_vs/browserLink - null null
+2026-11-30 09:58:30.711 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/_framework/aspnetcore-browser-refresh.js - 200 14929 application/javascript; charset=utf-8 30.8513ms
+2026-11-30 09:58:30.756 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/_vs/browserLink - 200 null text/javascript; charset=UTF-8 68.9831ms
+2026-11-30 09:58:30.808 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/swagger/v1/swagger.json - null null
+2026-11-30 09:58:30.854 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 46.354ms
+2026-11-30 10:06:36.010 +05:30 [INF] CodeMentorAI Serilog test started
+2026-11-30 10:06:36.116 +05:30 [INF] CodeMentorAI application started successfully
+2026-11-30 10:06:36.638 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-11-30 10:06:37.418 +05:30 [INF] Now listening on: https://localhost:7185
+2026-11-30 10:06:37.421 +05:30 [INF] Now listening on: http://localhost:5041
+2026-11-30 10:06:37.736 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-11-30 10:06:37.743 +05:30 [INF] Hosting environment: Development
+2026-11-30 10:06:37.749 +05:30 [INF] Content root path: C:\Users\gstng\Downloads\C#\WebApplication1\WebApplication1
+2026-11-30 10:06:39.676 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/swagger/index.html - null null
+2026-11-30 10:06:40.043 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/swagger/index.html - 200 null text/html;charset=utf-8 393.1763ms
+2026-11-30 10:06:40.073 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/_vs/browserLink - null null
+2026-11-30 10:06:40.073 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/_framework/aspnetcore-browser-refresh.js - null null
+2026-11-30 10:06:40.099 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/_framework/aspnetcore-browser-refresh.js - 200 14929 application/javascript; charset=utf-8 26.1746ms
+2026-11-30 10:06:40.148 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/_vs/browserLink - 200 null text/javascript; charset=UTF-8 75.8842ms
+2026-11-30 10:06:40.228 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/swagger/v1/swagger.json - null null
+2026-11-30 10:06:40.293 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 65.6734ms
+2026-11-30 16:09:06.028 +05:30 [INF] CodeMentorAI Serilog test started
+2026-11-30 16:09:06.099 +05:30 [INF] CodeMentorAI application started successfully
+2026-11-30 16:09:06.446 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-11-30 16:09:06.899 +05:30 [INF] Now listening on: https://localhost:7185
+2026-11-30 16:09:06.902 +05:30 [INF] Now listening on: http://localhost:5041
+2026-11-30 16:09:07.071 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-11-30 16:09:07.073 +05:30 [INF] Hosting environment: Development
+2026-11-30 16:09:07.074 +05:30 [INF] Content root path: C:\Users\gstng\Downloads\C#\WebApplication1\WebApplication1
+2026-11-30 16:09:18.432 +05:30 [INF] CodeMentorAI Serilog test started
+2026-11-30 16:09:18.483 +05:30 [INF] CodeMentorAI application started successfully
+2026-11-30 16:09:18.759 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-11-30 16:09:19.109 +05:30 [INF] Now listening on: https://localhost:7185
+2026-11-30 16:09:19.112 +05:30 [INF] Now listening on: http://localhost:5041
+2026-11-30 16:09:19.307 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-11-30 16:09:19.313 +05:30 [INF] Hosting environment: Development
+2026-11-30 16:09:19.314 +05:30 [INF] Content root path: C:\Users\gstng\Downloads\C#\WebApplication1\WebApplication1
+2026-11-30 16:09:31.140 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7185/api/Auth/login - application/json 61
+2026-11-30 16:09:31.543 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.AuthController.Login (CodeMentorAI)'
+2026-11-30 16:09:31.621 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(CodeMentorAI.DTOs.LoginRequest) on controller CodeMentorAI.Controllers.AuthController (CodeMentorAI).
+2026-11-30 16:09:38.344 +05:30 [INF] Executed DbCommand (152ms) [Parameters=[@request_Email='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [s].[StudentId], [s].[CreatedAt], [s].[Email], [s].[EmailVerificationTokenExpiresAt], [s].[EmailVerificationTokenHash], [s].[FullName], [s].[IsEmailVerified], [s].[PasswordHash]
+FROM [Students] AS [s]
+WHERE [s].[Email] = @request_Email
+2026-11-30 16:09:38.803 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType7`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType8`3[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], CodeMentorAI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-11-30 16:09:38.841 +05:30 [INF] Executed action CodeMentorAI.Controllers.AuthController.Login (CodeMentorAI) in 7192.5443ms
+2026-11-30 16:09:38.845 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.AuthController.Login (CodeMentorAI)'
+2026-11-30 16:09:38.854 +05:30 [INF] HTTP POST /api/Auth/login responded 200 in 7635.5656 ms
+2026-11-30 16:09:38.886 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7185/api/Auth/login - 200 null application/json; charset=utf-8 7770.1297ms
+2026-11-30 16:09:38.991 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/_framework/aspnetcore-browser-refresh.js - null null
+2026-11-30 16:09:38.995 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/_vs/browserLink - null null
+2026-11-30 16:09:39.014 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/_framework/aspnetcore-browser-refresh.js - 200 14929 application/javascript; charset=utf-8 23.181ms
+2026-11-30 16:09:39.153 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/_vs/browserLink - 200 null text/javascript; charset=UTF-8 157.3276ms
+2026-11-30 16:09:39.173 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/api/Dashboard - application/json null
+2026-11-30 16:09:39.334 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.DashboardController.GetDashboard (CodeMentorAI)'
+2026-11-30 16:09:39.349 +05:30 [INF] Route matched with {action = "GetDashboard", controller = "Dashboard"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetDashboard() on controller CodeMentorAI.Controllers.DashboardController (CodeMentorAI).
+2026-11-30 16:09:39.402 +05:30 [INF] Executed DbCommand (12ms) [Parameters=[@studentId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [s].[StudentId], [s].[CreatedAt], [s].[Email], [s].[EmailVerificationTokenExpiresAt], [s].[EmailVerificationTokenHash], [s].[FullName], [s].[IsEmailVerified], [s].[PasswordHash]
+FROM [Students] AS [s]
+WHERE [s].[StudentId] = @studentId
+2026-11-30 16:09:39.528 +05:30 [INF] Executed DbCommand (8ms) [Parameters=[@studentId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Submissions] AS [s]
+WHERE [s].[StudentId] = @studentId
+2026-11-30 16:09:39.590 +05:30 [INF] Executed DbCommand (10ms) [Parameters=[@studentId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Reviews] AS [r]
+WHERE EXISTS (
+    SELECT 1
+    FROM [Submissions] AS [s]
+    WHERE [s].[SubmissionId] = [r].[SubmissionId] AND [s].[StudentId] = @studentId)
+2026-11-30 16:09:39.607 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[@studentId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [StudentSkills] AS [s]
+WHERE [s].[StudentId] = @studentId
+2026-11-30 16:09:39.648 +05:30 [INF] Executed DbCommand (7ms) [Parameters=[@p='?' (DbType = Int32), @studentId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(@p) [s].[SubmissionId] AS [submissionId], [s].[Topic] AS [topic], [s].[Language] AS [language], [s].[SubmittedAt] AS [submittedAt]
+FROM [Submissions] AS [s]
+WHERE [s].[StudentId] = @studentId
+ORDER BY [s].[SubmittedAt] DESC
+2026-11-30 16:09:39.655 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType11`4[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType12`4[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], CodeMentorAI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[<>f__AnonymousType13`4[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Double, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], CodeMentorAI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[System.Collections.Generic.List`1[[<>f__AnonymousType10`4[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], CodeMentorAI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-11-30 16:09:39.697 +05:30 [INF] Executed action CodeMentorAI.Controllers.DashboardController.GetDashboard (CodeMentorAI) in 342.593ms
+2026-11-30 16:09:39.702 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.DashboardController.GetDashboard (CodeMentorAI)'
+2026-11-30 16:09:39.705 +05:30 [INF] HTTP GET /api/Dashboard responded 200 in 504.8712 ms
+2026-11-30 16:09:39.712 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/api/Dashboard - 200 null application/json; charset=utf-8 538.5813ms
+2026-11-30 16:09:39.763 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/api/Analytics - application/json null
+2026-11-30 16:09:39.788 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.AnalyticsController.GetAnalytics (CodeMentorAI)'
+2026-11-30 16:09:39.808 +05:30 [INF] Route matched with {action = "GetAnalytics", controller = "Analytics"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAnalytics() on controller CodeMentorAI.Controllers.AnalyticsController (CodeMentorAI).
+2026-11-30 16:09:40.078 +05:30 [INF] Executed DbCommand (8ms) [Parameters=[@studentId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Reviews] AS [r]
+INNER JOIN [Submissions] AS [s] ON [r].[SubmissionId] = [s].[SubmissionId]
+WHERE [s].[StudentId] = @studentId
+2026-11-30 16:09:40.099 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[@studentId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Submissions] AS [s]
+WHERE [s].[StudentId] = @studentId
+2026-11-30 16:09:40.220 +05:30 [INF] Executed DbCommand (18ms) [Parameters=[@studentId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Topic] AS [topic], COUNT(*) AS [totalReviews], ROUND(AVG(CAST([r].[Score] AS float)), 2) AS [averageScore]
+FROM [Reviews] AS [r]
+INNER JOIN [Submissions] AS [s] ON [r].[SubmissionId] = [s].[SubmissionId]
+WHERE [s].[StudentId] = @studentId
+GROUP BY [s].[Topic]
+ORDER BY ROUND(AVG(CAST([r].[Score] AS float)), 2) DESC
+2026-11-30 16:09:40.248 +05:30 [INF] Executed DbCommand (7ms) [Parameters=[@p='?' (DbType = Int32), @studentId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(@p) [r].[Score] AS [score], [s].[Topic] AS [topic], [r].[ReviewedAt] AS [reviewedAt]
+FROM [Reviews] AS [r]
+INNER JOIN [Submissions] AS [s] ON [r].[SubmissionId] = [s].[SubmissionId]
+WHERE [s].[StudentId] = @studentId
+ORDER BY [r].[ReviewedAt] DESC
+2026-11-30 16:09:40.256 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType4`4[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType5`5[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Double, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], CodeMentorAI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[System.Collections.Generic.List`1[[<>f__AnonymousType2`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Double, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], CodeMentorAI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[<>f__AnonymousType3`3[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], CodeMentorAI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-11-30 16:09:40.284 +05:30 [INF] Executed action CodeMentorAI.Controllers.AnalyticsController.GetAnalytics (CodeMentorAI) in 470.1228ms
+2026-11-30 16:09:40.290 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.AnalyticsController.GetAnalytics (CodeMentorAI)'
+2026-11-30 16:09:40.294 +05:30 [INF] HTTP GET /api/Analytics responded 200 in 517.5815 ms
+2026-11-30 16:09:40.301 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/api/Analytics - 200 null application/json; charset=utf-8 537.5396ms
+2026-11-30 16:09:40.349 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/api/PracticeHistory - application/json null
+2026-11-30 16:09:40.360 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.PracticeHistoryController.GetPracticeHistory (CodeMentorAI)'
+2026-11-30 16:09:40.379 +05:30 [INF] Route matched with {action = "GetPracticeHistory", controller = "PracticeHistory"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPracticeHistory() on controller CodeMentorAI.Controllers.PracticeHistoryController (CodeMentorAI).
+2026-11-30 16:09:40.430 +05:30 [INF] Executed DbCommand (17ms) [Parameters=[@studentId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[SubmissionId] AS [submissionId], [s].[Language] AS [language], [s].[Topic] AS [topic], [r].[Score] AS [score], [s].[SubmittedAt] AS [submittedAt], [r].[ReviewedAt] AS [reviewedAt]
+FROM [Reviews] AS [r]
+INNER JOIN [Submissions] AS [s] ON [r].[SubmissionId] = [s].[SubmissionId]
+WHERE [s].[StudentId] = @studentId
+ORDER BY [r].[ReviewedAt] DESC
+2026-11-30 16:09:40.434 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[<>f__AnonymousType16`6[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], CodeMentorAI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-11-30 16:09:40.441 +05:30 [INF] Executed action CodeMentorAI.Controllers.PracticeHistoryController.GetPracticeHistory (CodeMentorAI) in 57.9347ms
+2026-11-30 16:09:40.445 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.PracticeHistoryController.GetPracticeHistory (CodeMentorAI)'
+2026-11-30 16:09:40.446 +05:30 [INF] HTTP GET /api/PracticeHistory responded 200 in 91.1834 ms
+2026-11-30 16:09:40.450 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/api/PracticeHistory - 200 null application/json; charset=utf-8 100.2086ms
+2026-11-30 16:09:40.458 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/api/StudentSkills - application/json null
+2026-11-30 16:09:40.463 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.StudentSkillsController.GetMySkills (CodeMentorAI)'
+2026-11-30 16:09:40.476 +05:30 [INF] Route matched with {action = "GetMySkills", controller = "StudentSkills"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMySkills() on controller CodeMentorAI.Controllers.StudentSkillsController (CodeMentorAI).
+2026-11-30 16:09:40.498 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[@studentId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[SkillId] AS [skillId], [s].[Topic] AS [topic], [s].[TotalAttempts] AS [totalAttempts], [s].[AverageScore] AS [averageScore], [s].[LastPracticedAt] AS [lastPracticedAt]
+FROM [StudentSkills] AS [s]
+WHERE [s].[StudentId] = @studentId
+ORDER BY [s].[AverageScore] DESC
+2026-11-30 16:09:40.504 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[<>f__AnonymousType17`5[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Double, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Nullable`1[[System.DateTime, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], CodeMentorAI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-11-30 16:09:40.516 +05:30 [INF] Executed action CodeMentorAI.Controllers.StudentSkillsController.GetMySkills (CodeMentorAI) in 36.2788ms
+2026-11-30 16:09:40.520 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.StudentSkillsController.GetMySkills (CodeMentorAI)'
+2026-11-30 16:09:40.524 +05:30 [INF] HTTP GET /api/StudentSkills responded 200 in 61.6013 ms
+2026-11-30 16:09:40.527 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/api/StudentSkills - 200 null application/json; charset=utf-8 68.5906ms
+2026-11-30 16:09:56.820 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/_vs/browserLink - null null
+2026-11-30 16:09:56.828 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/_framework/aspnetcore-browser-refresh.js - null null
+2026-11-30 16:09:56.838 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/_framework/aspnetcore-browser-refresh.js - 200 14929 application/javascript; charset=utf-8 9.8988ms
+2026-11-30 16:09:56.845 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/_vs/browserLink - 200 null text/javascript; charset=UTF-8 26.3469ms
+2026-11-30 16:10:03.570 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7185/api/Auth/login - application/json 54
+2026-11-30 16:10:03.577 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.AuthController.Login (CodeMentorAI)'
+2026-11-30 16:10:03.579 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(CodeMentorAI.DTOs.LoginRequest) on controller CodeMentorAI.Controllers.AuthController (CodeMentorAI).
+2026-11-30 16:10:03.597 +05:30 [INF] Executed DbCommand (11ms) [Parameters=[@request_Email='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [s].[StudentId], [s].[CreatedAt], [s].[Email], [s].[EmailVerificationTokenExpiresAt], [s].[EmailVerificationTokenHash], [s].[FullName], [s].[IsEmailVerified], [s].[PasswordHash]
+FROM [Students] AS [s]
+WHERE [s].[Email] = @request_Email
+2026-11-30 16:10:03.712 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType7`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType8`3[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], CodeMentorAI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-11-30 16:10:03.715 +05:30 [INF] Executed action CodeMentorAI.Controllers.AuthController.Login (CodeMentorAI) in 134.1363ms
+2026-11-30 16:10:03.718 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.AuthController.Login (CodeMentorAI)'
+2026-11-30 16:10:03.720 +05:30 [INF] HTTP POST /api/Auth/login responded 200 in 145.3904 ms
+2026-11-30 16:10:03.723 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7185/api/Auth/login - 200 null application/json; charset=utf-8 152.7002ms
+2026-11-30 16:10:03.794 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/_framework/aspnetcore-browser-refresh.js - null null
+2026-11-30 16:10:03.795 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/_vs/browserLink - null null
+2026-11-30 16:10:03.803 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/_framework/aspnetcore-browser-refresh.js - 200 14929 application/javascript; charset=utf-8 8.6371ms
+2026-11-30 16:10:03.815 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/api/Dashboard - application/json null
+2026-11-30 16:10:03.891 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/_vs/browserLink - 200 null text/javascript; charset=UTF-8 70.5945ms
+2026-11-30 16:10:03.898 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.DashboardController.GetDashboard (CodeMentorAI)'
+2026-11-30 16:10:03.905 +05:30 [INF] Route matched with {action = "GetDashboard", controller = "Dashboard"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetDashboard() on controller CodeMentorAI.Controllers.DashboardController (CodeMentorAI).
+2026-11-30 16:10:03.914 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[@studentId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [s].[StudentId], [s].[CreatedAt], [s].[Email], [s].[EmailVerificationTokenExpiresAt], [s].[EmailVerificationTokenHash], [s].[FullName], [s].[IsEmailVerified], [s].[PasswordHash]
+FROM [Students] AS [s]
+WHERE [s].[StudentId] = @studentId
+2026-11-30 16:10:03.926 +05:30 [INF] Executed DbCommand (5ms) [Parameters=[@studentId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Submissions] AS [s]
+WHERE [s].[StudentId] = @studentId
+2026-11-30 16:10:03.942 +05:30 [INF] Executed DbCommand (10ms) [Parameters=[@studentId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Reviews] AS [r]
+WHERE EXISTS (
+    SELECT 1
+    FROM [Submissions] AS [s]
+    WHERE [s].[SubmissionId] = [r].[SubmissionId] AND [s].[StudentId] = @studentId)
+2026-11-30 16:10:03.981 +05:30 [INF] Executed DbCommand (9ms) [Parameters=[@studentId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT AVG(CAST([r].[Score] AS float))
+FROM [Reviews] AS [r]
+WHERE EXISTS (
+    SELECT 1
+    FROM [Submissions] AS [s]
+    WHERE [s].[SubmissionId] = [r].[SubmissionId] AND [s].[StudentId] = @studentId)
+2026-11-30 16:10:03.997 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[@studentId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [StudentSkills] AS [s]
+WHERE [s].[StudentId] = @studentId
+2026-11-30 16:10:04.010 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[@p='?' (DbType = Int32), @studentId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(@p) [s].[SubmissionId] AS [submissionId], [s].[Topic] AS [topic], [s].[Language] AS [language], [s].[SubmittedAt] AS [submittedAt]
+FROM [Submissions] AS [s]
+WHERE [s].[StudentId] = @studentId
+ORDER BY [s].[SubmittedAt] DESC
+2026-11-30 16:10:04.015 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType11`4[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType12`4[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], CodeMentorAI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[<>f__AnonymousType13`4[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Double, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], CodeMentorAI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[System.Collections.Generic.List`1[[<>f__AnonymousType10`4[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], CodeMentorAI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-11-30 16:10:04.023 +05:30 [INF] Executed action CodeMentorAI.Controllers.DashboardController.GetDashboard (CodeMentorAI) in 113.7253ms
+2026-11-30 16:10:04.025 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.DashboardController.GetDashboard (CodeMentorAI)'
+2026-11-30 16:10:04.027 +05:30 [INF] HTTP GET /api/Dashboard responded 200 in 129.1993 ms
+2026-11-30 16:10:04.029 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/api/Dashboard - 200 null application/json; charset=utf-8 213.5349ms
+2026-11-30 16:10:04.040 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/api/Analytics - application/json null
+2026-11-30 16:10:04.046 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.AnalyticsController.GetAnalytics (CodeMentorAI)'
+2026-11-30 16:10:04.048 +05:30 [INF] Route matched with {action = "GetAnalytics", controller = "Analytics"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAnalytics() on controller CodeMentorAI.Controllers.AnalyticsController (CodeMentorAI).
+2026-11-30 16:10:04.063 +05:30 [INF] Executed DbCommand (5ms) [Parameters=[@studentId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Reviews] AS [r]
+INNER JOIN [Submissions] AS [s] ON [r].[SubmissionId] = [s].[SubmissionId]
+WHERE [s].[StudentId] = @studentId
+2026-11-30 16:10:04.087 +05:30 [INF] Executed DbCommand (9ms) [Parameters=[@studentId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT AVG(CAST([r].[Score] AS float))
+FROM [Reviews] AS [r]
+INNER JOIN [Submissions] AS [s] ON [r].[SubmissionId] = [s].[SubmissionId]
+WHERE [s].[StudentId] = @studentId
+2026-11-30 16:10:04.116 +05:30 [INF] Executed DbCommand (7ms) [Parameters=[@studentId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT MAX([r].[Score])
+FROM [Reviews] AS [r]
+INNER JOIN [Submissions] AS [s] ON [r].[SubmissionId] = [s].[SubmissionId]
+WHERE [s].[StudentId] = @studentId
+2026-11-30 16:10:04.137 +05:30 [INF] Executed DbCommand (7ms) [Parameters=[@studentId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT MIN([r].[Score])
+FROM [Reviews] AS [r]
+INNER JOIN [Submissions] AS [s] ON [r].[SubmissionId] = [s].[SubmissionId]
+WHERE [s].[StudentId] = @studentId
+2026-11-30 16:10:04.144 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[@studentId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Submissions] AS [s]
+WHERE [s].[StudentId] = @studentId
+2026-11-30 16:10:04.160 +05:30 [INF] Executed DbCommand (11ms) [Parameters=[@studentId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Topic] AS [topic], COUNT(*) AS [totalReviews], ROUND(AVG(CAST([r].[Score] AS float)), 2) AS [averageScore]
+FROM [Reviews] AS [r]
+INNER JOIN [Submissions] AS [s] ON [r].[SubmissionId] = [s].[SubmissionId]
+WHERE [s].[StudentId] = @studentId
+GROUP BY [s].[Topic]
+ORDER BY ROUND(AVG(CAST([r].[Score] AS float)), 2) DESC
+2026-11-30 16:10:04.171 +05:30 [INF] Executed DbCommand (6ms) [Parameters=[@p='?' (DbType = Int32), @studentId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(@p) [r].[Score] AS [score], [s].[Topic] AS [topic], [r].[ReviewedAt] AS [reviewedAt]
+FROM [Reviews] AS [r]
+INNER JOIN [Submissions] AS [s] ON [r].[SubmissionId] = [s].[SubmissionId]
+WHERE [s].[StudentId] = @studentId
+ORDER BY [r].[ReviewedAt] DESC
+2026-11-30 16:10:04.176 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType4`4[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType5`5[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Double, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], CodeMentorAI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[System.Collections.Generic.List`1[[<>f__AnonymousType2`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Double, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], CodeMentorAI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[<>f__AnonymousType3`3[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], CodeMentorAI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-11-30 16:10:04.181 +05:30 [INF] Executed action CodeMentorAI.Controllers.AnalyticsController.GetAnalytics (CodeMentorAI) in 129.1634ms
+2026-11-30 16:10:04.183 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.AnalyticsController.GetAnalytics (CodeMentorAI)'
+2026-11-30 16:10:04.185 +05:30 [INF] HTTP GET /api/Analytics responded 200 in 139.7609 ms
+2026-11-30 16:10:04.189 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/api/Analytics - 200 null application/json; charset=utf-8 148.0722ms
+2026-11-30 16:10:04.215 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/api/PracticeHistory - application/json null
+2026-11-30 16:10:04.221 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.PracticeHistoryController.GetPracticeHistory (CodeMentorAI)'
+2026-11-30 16:10:04.223 +05:30 [INF] Route matched with {action = "GetPracticeHistory", controller = "PracticeHistory"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPracticeHistory() on controller CodeMentorAI.Controllers.PracticeHistoryController (CodeMentorAI).
+2026-11-30 16:10:04.238 +05:30 [INF] Executed DbCommand (9ms) [Parameters=[@studentId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[SubmissionId] AS [submissionId], [s].[Language] AS [language], [s].[Topic] AS [topic], [r].[Score] AS [score], [s].[SubmittedAt] AS [submittedAt], [r].[ReviewedAt] AS [reviewedAt]
+FROM [Reviews] AS [r]
+INNER JOIN [Submissions] AS [s] ON [r].[SubmissionId] = [s].[SubmissionId]
+WHERE [s].[StudentId] = @studentId
+ORDER BY [r].[ReviewedAt] DESC
+2026-11-30 16:10:04.244 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[<>f__AnonymousType16`6[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], CodeMentorAI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-11-30 16:10:04.252 +05:30 [INF] Executed action CodeMentorAI.Controllers.PracticeHistoryController.GetPracticeHistory (CodeMentorAI) in 25.2653ms
+2026-11-30 16:10:04.254 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.PracticeHistoryController.GetPracticeHistory (CodeMentorAI)'
+2026-11-30 16:10:04.256 +05:30 [INF] HTTP GET /api/PracticeHistory responded 200 in 36.2366 ms
+2026-11-30 16:10:04.259 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/api/PracticeHistory - 200 null application/json; charset=utf-8 43.7118ms
+2026-11-30 16:10:04.277 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/api/StudentSkills - application/json null
+2026-11-30 16:10:04.284 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.StudentSkillsController.GetMySkills (CodeMentorAI)'
+2026-11-30 16:10:04.288 +05:30 [INF] Route matched with {action = "GetMySkills", controller = "StudentSkills"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMySkills() on controller CodeMentorAI.Controllers.StudentSkillsController (CodeMentorAI).
+2026-11-30 16:10:04.301 +05:30 [INF] Executed DbCommand (7ms) [Parameters=[@studentId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[SkillId] AS [skillId], [s].[Topic] AS [topic], [s].[TotalAttempts] AS [totalAttempts], [s].[AverageScore] AS [averageScore], [s].[LastPracticedAt] AS [lastPracticedAt]
+FROM [StudentSkills] AS [s]
+WHERE [s].[StudentId] = @studentId
+ORDER BY [s].[AverageScore] DESC
+2026-11-30 16:10:04.310 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[<>f__AnonymousType17`5[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Double, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Nullable`1[[System.DateTime, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], CodeMentorAI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-11-30 16:10:04.321 +05:30 [INF] Executed action CodeMentorAI.Controllers.StudentSkillsController.GetMySkills (CodeMentorAI) in 29.7348ms
+2026-11-30 16:10:04.325 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.StudentSkillsController.GetMySkills (CodeMentorAI)'
+2026-11-30 16:10:04.327 +05:30 [INF] HTTP GET /api/StudentSkills responded 200 in 44.2393 ms
+2026-11-30 16:10:04.331 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/api/StudentSkills - 200 null application/json; charset=utf-8 53.6698ms

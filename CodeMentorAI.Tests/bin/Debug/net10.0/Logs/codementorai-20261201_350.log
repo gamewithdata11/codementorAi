@@ -1,0 +1,19 @@
+2026-12-01 22:13:36.048 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:13:36.075 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:13:36.082 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:13:36.089 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-01 22:13:36.111 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-01 22:13:36.126 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-01 22:13:36.126 +05:30 [INF] Hosting environment: Testing
+2026-12-01 22:13:36.126 +05:30 [INF] Content root path: C:\Users\gstng\Downloads\C#\WebApplication1\WebApplication1
+2026-12-01 22:13:36.218 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost/api/Submissions - application/json; charset=utf-8 81
+2026-12-01 22:13:36.268 +05:30 [WRN] Failed to determine the https port for redirect.
+2026-12-01 22:13:36.398 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost/api/Submissions - 401 null null 183.6844ms
+2026-12-01 22:13:37.073 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost/api/EmailVerification/verify?email=test@example.com&token=BqoJc2Twgx4_uo1aXBOgNCPGp0jeBbBGRWCloip5pYk - null null
+2026-12-01 22:13:37.076 +05:30 [WRN] Failed to determine the https port for redirect.
+2026-12-01 22:13:37.100 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.EmailVerificationController.Verify (CodeMentorAI)'
+2026-12-01 22:13:37.115 +05:30 [INF] Route matched with {action = "Verify", controller = "EmailVerification"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Verify(System.String, System.String) on controller CodeMentorAI.Controllers.EmailVerificationController (CodeMentorAI).
+2026-12-01 22:13:37.190 +05:30 [INF] Executed action CodeMentorAI.Controllers.EmailVerificationController.Verify (CodeMentorAI) in 72.8596ms
+2026-12-01 22:13:37.190 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.EmailVerificationController.Verify (CodeMentorAI)'
+2026-12-01 22:13:37.192 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost/api/EmailVerification/verify?email=test@example.com&token=BqoJc2Twgx4_uo1aXBOgNCPGp0jeBbBGRWCloip5pYk - 400 null application/json; charset=utf-8 117.9451ms
+2026-12-01 22:13:37.202 +05:30 [INF] Application is shutting down...

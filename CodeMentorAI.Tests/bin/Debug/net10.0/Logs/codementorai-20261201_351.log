@@ -1,0 +1,58 @@
+2026-12-01 22:13:36.127 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:13:36.137 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:13:36.149 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-01 22:13:36.156 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-01 22:13:36.156 +05:30 [INF] Hosting environment: Testing
+2026-12-01 22:13:36.156 +05:30 [INF] Content root path: C:\Users\gstng\Downloads\C#\WebApplication1\WebApplication1
+2026-12-01 22:13:36.369 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-01 22:13:36.373 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-01 22:13:36.375 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-01 22:13:36.375 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-01 22:13:36.376 +05:30 [INF] HTTP POST /api/Submissions responded 401 in 106.1329 ms
+2026-12-01 22:13:36.376 +05:30 [INF] HTTP POST /api/Dashboard/change-password responded 401 in 103.3544 ms
+2026-12-01 22:13:36.466 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:13:36.466 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:13:36.475 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:13:36.475 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:13:36.495 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-12-01 22:13:36.495 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-12-01 22:13:36.495 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-01 22:13:36.506 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-01 22:13:36.506 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-01 22:13:36.506 +05:30 [INF] Hosting environment: Testing
+2026-12-01 22:13:36.506 +05:30 [INF] Content root path: C:\Users\gstng\Downloads\C#\WebApplication1\WebApplication1
+2026-12-01 22:13:36.519 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-01 22:13:36.519 +05:30 [INF] Hosting environment: Testing
+2026-12-01 22:13:36.519 +05:30 [INF] Content root path: C:\Users\gstng\Downloads\C#\WebApplication1\WebApplication1
+2026-12-01 22:13:36.521 +05:30 [INF] Application is shutting down...
+2026-12-01 22:13:36.558 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:13:36.565 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:13:36.575 +05:30 [INF] HTTP POST /api/PasswordReset/reset-password responded 400 in 305.0405 ms
+2026-12-01 22:13:36.575 +05:30 [INF] HTTP POST /api/Auth/register responded 400 in 305.0923 ms
+2026-12-01 22:13:36.588 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-01 22:13:36.591 +05:30 [INF] HTTP POST /api/PasswordReset/reset-password responded 400 in 7.5379 ms
+2026-12-01 22:13:36.591 +05:30 [INF] HTTP POST /api/Auth/register responded 400 in 7.8519 ms
+2026-12-01 22:13:36.599 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-01 22:13:36.599 +05:30 [INF] Hosting environment: Testing
+2026-12-01 22:13:36.599 +05:30 [INF] Content root path: C:\Users\gstng\Downloads\C#\WebApplication1\WebApplication1
+2026-12-01 22:13:36.609 +05:30 [INF] HTTP POST /api/PasswordReset/reset-password responded 400 in 14.9306 ms
+2026-12-01 22:13:36.609 +05:30 [INF] HTTP POST /api/Auth/register responded 400 in 13.4304 ms
+2026-12-01 22:13:36.612 +05:30 [INF] HTTP POST /api/PasswordReset/reset-password responded 400 in 2.6229 ms
+2026-12-01 22:13:36.615 +05:30 [INF] HTTP POST /api/Auth/register responded 400 in 2.8978 ms
+2026-12-01 22:13:36.616 +05:30 [INF] HTTP POST /api/PasswordReset/reset-password responded 400 in 2.5349 ms
+2026-12-01 22:13:36.618 +05:30 [INF] HTTP POST /api/PasswordReset/reset-password responded 429 in 1.3766 ms
+2026-12-01 22:13:36.642 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:13:36.650 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:13:36.698 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-01 22:13:36.710 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-01 22:13:36.710 +05:30 [INF] Hosting environment: Testing
+2026-12-01 22:13:36.710 +05:30 [INF] Content root path: C:\Users\gstng\Downloads\C#\WebApplication1\WebApplication1
+2026-12-01 22:13:36.713 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost/api/v1.0/Submissions - null null
+2026-12-01 22:13:36.733 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost/api/v1.0/Submissions - 401 null null 19.8438ms
+2026-12-01 22:13:36.737 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost/api/v1.0/Analytics - null null
+2026-12-01 22:13:36.756 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost/api/v1.0/Analytics - 401 null null 19.6711ms
+2026-12-01 22:13:36.770 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost/api/v1.0/StudentSkills - null null
+2026-12-01 22:13:36.776 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost/api/v1.0/StudentSkills - 401 null null 6.1008ms
+2026-12-01 22:13:36.793 +05:30 [INF] Application is shutting down...

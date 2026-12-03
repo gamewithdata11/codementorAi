@@ -1,0 +1,33 @@
+2026-12-01 22:13:38.146 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:13:38.185 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:13:38.190 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType7`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType8`3[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], CodeMentorAI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-12-01 22:13:38.204 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-01 22:13:38.209 +05:30 [INF] Saved 2 entities to in-memory store.
+2026-12-01 22:13:38.211 +05:30 [INF] HTTP POST /api/Auth/login responded 200 in 147.3572 ms
+2026-12-01 22:13:38.212 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-01 22:13:38.219 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-01 22:13:38.224 +05:30 [INF] Saved 4 entities to in-memory store.
+2026-12-01 22:13:38.225 +05:30 [INF] Saved 3 entities to in-memory store.
+2026-12-01 22:13:38.226 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-01 22:13:38.226 +05:30 [INF] Hosting environment: Testing
+2026-12-01 22:13:38.226 +05:30 [INF] Content root path: C:\Users\gstng\Downloads\C#\WebApplication1\WebApplication1
+2026-12-01 22:13:38.240 +05:30 [INF] Saved 2 entities to in-memory store.
+2026-12-01 22:13:38.246 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-01 22:13:38.265 +05:30 [INF] Saved 3 entities to in-memory store.
+2026-12-01 22:13:38.274 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-12-01 22:13:38.277 +05:30 [INF] Saved 1 entities to in-memory store.
+2026-12-01 22:13:38.278 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost/api/EmailVerification/verify?email=test@example.com&token=abc - null null
+2026-12-01 22:13:38.279 +05:30 [INF] HTTP POST /api/Submissions responded 400 in 29.5767 ms
+2026-12-01 22:13:38.314 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:13:38.316 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-01 22:13:38.318 +05:30 [INF] HTTP GET /api/Submissions responded 200 in 43.9568 ms
+2026-12-01 22:13:38.322 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:13:38.324 +05:30 [INF] HTTP GET /api/EmailVerification/verify responded 200 in 42.2143 ms
+2026-12-01 22:13:38.364 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:13:38.366 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType4`4[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType5`5[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Double, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], CodeMentorAI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[System.Collections.Generic.List`1[[<>f__AnonymousType2`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Double, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], CodeMentorAI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[<>f__AnonymousType3`3[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], CodeMentorAI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-01 22:13:38.384 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:13:38.455 +05:30 [WRN] Failed to determine the https port for redirect.
+2026-12-01 22:13:38.459 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-01 22:13:38.459 +05:30 [INF] Hosting environment: Testing
+2026-12-01 22:13:38.459 +05:30 [INF] Content root path: C:\Users\gstng\Downloads\C#\WebApplication1\WebApplication1
+2026-12-01 22:13:38.526 +05:30 [INF] Application is shutting down...

@@ -1,0 +1,14 @@
+2026-12-01 22:13:37.548 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:13:37.567 +05:30 [INF] Saved 1 entities to in-memory store.
+2026-12-01 22:13:37.577 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:13:37.568 +05:30 [INF] Saved 1 entities to in-memory store.
+2026-12-01 22:13:37.579 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-01 22:13:37.580 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-01 22:13:37.584 +05:30 [INF] HTTP GET /api/Analytics responded 200 in 453.6312 ms
+2026-12-01 22:13:37.602 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-01 22:13:37.674 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:13:37.682 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:13:37.768 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-01 22:13:37.768 +05:30 [INF] Hosting environment: Testing
+2026-12-01 22:13:37.768 +05:30 [INF] Content root path: C:\Users\gstng\Downloads\C#\WebApplication1\WebApplication1
+2026-12-01 22:13:37.810 +05:30 [INF] Application is shutting down...

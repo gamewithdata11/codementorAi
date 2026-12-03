@@ -1,0 +1,25 @@
+2026-12-01 22:13:37.961 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:13:37.979 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-01 22:13:37.988 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:13:37.987 +05:30 [WRN] Failed to determine the https port for redirect.
+2026-12-01 22:13:37.990 +05:30 [INF] HTTP POST /api/Dashboard/change-password responded 200 in 262.9894 ms
+2026-12-01 22:13:37.990 +05:30 [INF] Saved 2 entities to in-memory store.
+2026-12-01 22:13:37.996 +05:30 [INF] HTTP GET /swagger/index.html responded 404 in 7.2996 ms
+2026-12-01 22:13:37.998 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-01 22:13:38.049 +05:30 [INF] HTTP POST /api/Auth/login responded 200 in 162.9128 ms
+2026-12-01 22:13:38.073 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:13:38.073 +05:30 [INF] HTTP POST /api/EmailVerification/resend responded 200 in 29.0396 ms
+2026-12-01 22:13:38.095 +05:30 [WRN] Failed to determine the https port for redirect.
+2026-12-01 22:13:38.095 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:13:38.096 +05:30 [INF] Saved 1 entities to in-memory store.
+2026-12-01 22:13:38.123 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:13:38.131 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:13:38.275 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-01 22:13:38.275 +05:30 [INF] Hosting environment: Testing
+2026-12-01 22:13:38.275 +05:30 [INF] Content root path: C:\Users\gstng\Downloads\C#\WebApplication1\WebApplication1
+2026-12-01 22:13:38.327 +05:30 [INF] Application is shutting down...
+2026-12-01 22:13:38.393 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost/api/PracticeHistory - null null
+2026-12-01 22:13:38.397 +05:30 [WRN] Failed to determine the https port for redirect.
+2026-12-01 22:13:38.415 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.PracticeHistoryController.GetPracticeHistory (CodeMentorAI)'
+2026-12-01 22:13:38.469 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.PracticeHistoryController.GetPracticeHistory (CodeMentorAI)'
+2026-12-01 22:13:38.476 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost/api/PracticeHistory - 200 null application/json; charset=utf-8 82.9556ms

@@ -1,0 +1,2797 @@
+﻿
+/* General styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f6fb;
+    color: #202438;
+}
+
+/* Header */
+header {
+    background: #202b50;
+    color: white;
+    padding: 20px 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+    header h1 {
+        font-size: 24px;
+    }
+
+/* Main container */
+.container {
+    max-width: 1200px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+/* Welcome section */
+.welcome {
+    margin-bottom: 25px;
+}
+
+    .welcome h2 {
+        font-size: 27px;
+        margin-bottom: 8px;
+    }
+
+/* Statistics cards */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+    transition: transform 0.2s ease;
+}
+
+    .card:hover {
+        transform: translateY(-4px);
+    }
+
+    .card h3 {
+        color: #69718a;
+        font-size: 14px;
+        margin-bottom: 15px;
+    }
+
+    .card p {
+        font-size: 30px;
+        font-weight: bold;
+        color: #3449a5;
+    }
+
+/* Content panels */
+.panel {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+    .panel h3 {
+        margin-bottom: 18px;
+        color: #202b50;
+    }
+
+/* Buttons */
+button {
+    background: #4056b4;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+    button:hover {
+        background: #293d91;
+    }
+
+/* Dashboard status */
+#status {
+    margin-top: 15px;
+    color: #3449a5;
+}
+
+/* Recent submissions */
+#recentSubmissions {
+    line-height: 1.8;
+    color: #515a72;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #69718a;
+}
+
+/* Mobile responsive design */
+@media (max-width: 600px) {
+    header {
+        padding: 18px;
+        gap: 12px;
+    }
+
+        header h1 {
+            font-size: 20px;
+        }
+
+    .welcome h2 {
+        font-size: 22px;
+    }
+
+    .container {
+        margin-top: 25px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+}
+
+/* Student Skills Progress */
+
+.skill-item {
+    background: #f8f9fd;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+}
+
+    .skill-item h4 {
+        color: #202b50;
+        margin-bottom: 12px;
+    }
+
+    .skill-item p {
+        margin-bottom: 10px;
+        color: #515a72;
+    }
+
+.progress-track {
+    width: 100%;
+    height: 12px;
+    background: #e1e5f0;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 12px 0;
+}
+
+.progress-bar {
+    height: 100%;
+    background: #4056b4;
+    border-radius: 10px;
+    transition: width 0.4s ease;
+}
+
+/* Code Submission Form */
+
+#codeSubmissionForm {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+    #codeSubmissionForm label {
+        font-weight: bold;
+        color: #202b50;
+        margin-top: 8px;
+    }
+
+    #codeSubmissionForm input,
+    #codeSubmissionForm select,
+    #codeSubmissionForm textarea {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #d5dbea;
+        border-radius: 7px;
+        font-size: 15px;
+        background: #ffffff;
+        color: #202438;
+    }
+
+    #codeSubmissionForm textarea {
+        font-family: Consolas, monospace;
+        resize: vertical;
+        min-height: 220px;
+        line-height: 1.5;
+    }
+
+        #codeSubmissionForm input:focus,
+        #codeSubmissionForm select:focus,
+        #codeSubmissionForm textarea:focus {
+            outline: 2px solid #4056b4;
+            border-color: #4056b4;
+        }
+
+#submissionStatus {
+    margin-top: 15px;
+    font-weight: 600;
+}
+
+/* Recent Code Submissions */
+
+.submission-item {
+    background: #f8f9fd;
+    border: 1px solid #e1e5f0;
+    padding: 18px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+}
+
+    .submission-item p {
+        margin-bottom: 10px;
+        color: #515a72;
+    }
+
+    .submission-item button {
+        margin-top: 5px;
+        background: #4056b4;
+    }
+
+        .submission-item button:hover {
+            background: #293d91;
+        }
+
+/* AI Review Results */
+.review-output {
+    margin-top: 15px;
+    padding: 18px;
+    background: #f0f4ff;
+    border-left: 4px solid #4056b4;
+    border-radius: 10px;
+}
+
+    .review-output h3 {
+        color: #293d91;
+        margin-bottom: 12px;
+    }
+
+    .review-output p {
+        color: #343b50;
+        line-height: 1.6;
+        margin-bottom: 10px;
+    }
+
+.submission-item button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* CODING PRACTICE MODULE */
+
+#codingPractice {
+    margin-top: 30px;
+}
+
+    #codingPractice h2 {
+        color: #293d91;
+        margin-bottom: 10px;
+    }
+
+    #codingPractice label {
+        display: block;
+        margin-top: 18px;
+        margin-bottom: 8px;
+        font-weight: 600;
+        color: #343b50;
+    }
+
+    #codingPractice select {
+        padding: 10px 14px;
+        border: 1px solid #cbd2e1;
+        border-radius: 8px;
+        margin-right: 12px;
+        min-width: 140px;
+        font-size: 15px;
+    }
+
+    #codingPractice textarea {
+        display: block;
+        width: 100%;
+        min-height: 220px;
+        padding: 15px;
+        margin-top: 8px;
+        border: 1px solid #cbd2e1;
+        border-radius: 10px;
+        font-family: Consolas, monospace;
+        font-size: 15px;
+        resize: vertical;
+        box-sizing: border-box;
+    }
+
+    #codingPractice button {
+        padding: 12px 20px;
+        margin-top: 15px;
+        background: #4056b4;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 15px;
+    }
+
+        #codingPractice button:hover {
+            background: #293d91;
+        }
+
+        #codingPractice button:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+
+#practiceQuestion {
+    background: #f0f4ff;
+    padding: 18px;
+    margin-top: 20px;
+    border-left: 4px solid #4056b4;
+    border-radius: 8px;
+    line-height: 1.6;
+}
+
+#practiceResult {
+    margin-top: 20px;
+    padding: 18px;
+    background: #f8f9fd;
+    border-radius: 10px;
+    line-height: 1.7;
+}
+
+    #practiceResult h3 {
+        color: #293d91;
+        margin-bottom: 12px;
+    }
+
+    #practiceResult p {
+        margin-bottom: 10px;
+        color: #343b50;
+    }
+
+/* PRACTICE HISTORY DESIGN */
+
+#practiceHistory {
+    margin-top: 30px;
+}
+
+    #practiceHistory .stats-container {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+        margin: 20px 0;
+    }
+
+    #practiceHistory .stat-card {
+        background: #f0f4ff;
+        padding: 20px;
+        border-radius: 12px;
+        border: 1px solid #dce3f5;
+    }
+
+        #practiceHistory .stat-card h3 {
+            color: #4056b4;
+            font-size: 16px;
+        }
+
+        #practiceHistory .stat-card p {
+            font-size: 25px;
+            font-weight: 700;
+            margin-top: 10px;
+        }
+
+#practiceHistoryList .submission-item {
+    background: #ffffff;
+    border: 1px solid #dce3f5;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.04);
+    margin-top: 15px;
+}
+
+    #practiceHistoryList .submission-item h3 {
+        color: #293d91;
+    }
+
+@media (max-width: 600px) {
+    #practiceHistory .stats-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* PERFORMANCE ANALYTICS CHARTS */
+
+#performanceCharts {
+    margin-top: 30px;
+}
+
+    #performanceCharts h2 {
+        color: #293d91;
+        margin-bottom: 10px;
+    }
+
+.chart-container {
+    position: relative;
+    width: 100%;
+    height: 350px;
+    margin-top: 25px;
+    margin-bottom: 30px;
+    padding: 20px;
+    background: #ffffff;
+    border: 1px solid #e1e5f0;
+    border-radius: 12px;
+    box-sizing: border-box;
+}
+
+    .chart-container h3 {
+        color: #4056b4;
+        margin-bottom: 20px;
+    }
+
+@media (max-width: 600px) {
+    .chart-container {
+        height: 280px;
+        padding: 12px;
+    }
+}
+
+/* PERFORMANCE SUMMARY CARDS */
+
+.performance-summary {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    margin: 25px 0;
+}
+
+.performance-card {
+    padding: 22px;
+    background: #f0f4ff;
+    border: 1px solid #dce3f5;
+    border-radius: 12px;
+    text-align: center;
+}
+
+    .performance-card h3 {
+        color: #4056b4;
+        font-size: 16px;
+        margin-bottom: 12px;
+    }
+
+    .performance-card p {
+        font-size: 27px;
+        font-weight: 700;
+        color: #293d91;
+    }
+
+@media (max-width: 600px) {
+    .performance-summary {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* HEADER ACTIONS */
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+#logoutButton {
+    background: #dc3545;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+    #logoutButton:hover {
+        background: #b02a37;
+    }
+
+@media (max-width: 600px) {
+    header {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .header-actions {
+        width: 100%;
+    }
+}
+
+/* Authentication Page */
+.auth-container {
+    max-width: 450px;
+    margin: 60px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+    .auth-container h1,
+    .auth-container h2 {
+        text-align: center;
+        margin-bottom: 15px;
+    }
+
+    .auth-container p {
+        text-align: center;
+        color: #666;
+        margin-bottom: 20px;
+    }
+
+.auth-tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+    .auth-tabs button {
+        flex: 1;
+    }
+
+.auth-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.auth-container input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+.auth-container button {
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background: #4057b2;
+    color: white;
+    cursor: pointer;
+}
+
+    .auth-container button:hover {
+        background: #30448f;
+    }
+
+.auth-container .active {
+    background: #263b91;
+}
+
+#authMessage {
+    margin-top: 15px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Student Profile Styling */
+.profile-details {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    margin-top: 20px;
+}
+
+    .profile-details div {
+        padding: 15px;
+        background: #f3f5fc;
+        border-radius: 8px;
+        border-left: 4px solid #4056b4;
+    }
+
+    .profile-details strong {
+        display: block;
+        color: #4056b4;
+        margin-bottom: 6px;
+    }
+
+    .profile-details span {
+        color: #263238;
+        overflow-wrap: anywhere;
+    }
+
+@media (max-width: 600px) {
+    .profile-details {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =====================================
+   EDIT STUDENT PROFILE STYLING
+===================================== */
+
+#studentProfileSection {
+    background: #ffffff;
+    padding: 28px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+}
+
+    #studentProfileSection h2 {
+        color: #202c50;
+        margin-bottom: 22px;
+        font-size: 25px;
+    }
+
+/* Profile details grid */
+.profile-details {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    margin-bottom: 22px;
+}
+
+    .profile-details div {
+        padding: 16px;
+        background: #f2f4fc;
+        border-radius: 9px;
+        border-left: 4px solid #4056b4;
+    }
+
+    .profile-details strong {
+        display: block;
+        color: #4056b4;
+        margin-bottom: 8px;
+    }
+
+    .profile-details span {
+        display: block;
+        color: #263238;
+        overflow-wrap: anywhere;
+    }
+
+/* Edit Profile button */
+#editProfileButton {
+    background: #4056b4;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+    #editProfileButton:hover {
+        background: #293e91;
+    }
+
+/* Edit form */
+#editProfileForm {
+    background: #f7f8fc;
+    padding: 24px;
+    border-radius: 10px;
+    border: 1px solid #e1e5f2;
+}
+
+    #editProfileForm h3 {
+        color: #202c50;
+        margin-bottom: 20px;
+    }
+
+    #editProfileForm label {
+        display: block;
+        font-weight: 600;
+        color: #344267;
+        margin: 15px 0 8px;
+    }
+
+    #editProfileForm input {
+        display: block;
+        width: 100%;
+        padding: 13px;
+        border: 1px solid #d4d9e8;
+        border-radius: 7px;
+        font-size: 15px;
+        box-sizing: border-box;
+        background: #ffffff;
+        outline: none;
+    }
+
+        #editProfileForm input:focus {
+            border-color: #4056b4;
+            box-shadow: 0 0 0 3px rgba(64, 86, 180, 0.12);
+        }
+
+/* Save and Cancel buttons */
+.profile-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+#saveProfileButton,
+#cancelProfileButton {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 7px;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#saveProfileButton {
+    background: #4056b4;
+}
+
+    #saveProfileButton:hover {
+        background: #293e91;
+    }
+
+#cancelProfileButton {
+    background: #6b7280;
+}
+
+    #cancelProfileButton:hover {
+        background: #4b5563;
+    }
+
+#saveProfileButton:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Update message */
+#profileUpdateMessage {
+    margin-top: 16px;
+    font-weight: 600;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+    .profile-details {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-actions {
+        flex-direction: column;
+    }
+
+    #saveProfileButton,
+    #cancelProfileButton {
+        width: 100%;
+    }
+
+    #studentProfileSection {
+        padding: 18px;
+    }
+}
+
+/* Hide empty review output boxes */
+.review-output:empty {
+    display: none;
+}
+
+#changePasswordSection form {
+    max-width: 500px;
+    margin-top: 20px;
+}
+
+#changePasswordSection label {
+    display: block;
+    margin: 15px 0 7px;
+    font-weight: 600;
+    color: #263238;
+}
+
+#changePasswordSection input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccd2df;
+    border-radius: 7px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+    #changePasswordSection input:focus {
+        outline: none;
+        border-color: #4056b4;
+        box-shadow: 0 0 4px rgba(64, 86, 180, 0.3);
+    }
+
+#changePasswordSection button {
+    margin-top: 20px;
+    padding: 12px 22px;
+    background: #4056b4;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+    #changePasswordSection button:disabled {
+        opacity: 0.6;
+        cursor: not-allowed;
+    }
+
+#passwordUpdateMessage {
+    margin-top: 15px;
+    font-weight: 600;
+}
+
+.forgot-password-container {
+    text-align: right;
+    margin: 12px 0 20px;
+}
+
+    .forgot-password-container a {
+        color: #4056b4;
+        text-decoration: none;
+        font-weight: 600;
+    }
+
+        .forgot-password-container a:hover {
+            text-decoration: underline;
+        }
+
+#forgotPasswordForm {
+    margin-top: 20px;
+}
+
+    #forgotPasswordForm h3 {
+        color: #263238;
+        margin-bottom: 18px;
+    }
+
+    #forgotPasswordForm label {
+        display: block;
+        margin: 12px 0 7px;
+        font-weight: 600;
+    }
+
+    #forgotPasswordForm input {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #ccd2df;
+        border-radius: 7px;
+        box-sizing: border-box;
+    }
+
+    #forgotPasswordForm button {
+        margin-top: 15px;
+        padding: 11px 18px;
+        border: none;
+        border-radius: 7px;
+        background: #4056b4;
+        color: white;
+        cursor: pointer;
+    }
+
+        #forgotPasswordForm button:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+
+#forgotPasswordMessage {
+    margin-top: 15px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+
+
+
+
+/* ==========================================
+   CODEMENTORAI - MODERN DASHBOARD THEME
+   Visual improvements only
+========================================== */
+
+:root {
+    --primary: #4f46e5;
+    --primary-dark: #3730a3;
+    --background: #f5f7fc;
+    --surface: #ffffff;
+    --text-main: #172033;
+    --text-muted: #64748b;
+    --border: #e5eaf3;
+    --shadow: 0 8px 25px rgba(30, 41, 59, 0.06);
+}
+
+body {
+    background: var(--background);
+    color: var(--text-main);
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background: linear-gradient(120deg, #172554, #3730a3);
+    padding: 20px 5%;
+    box-shadow: 0 4px 18px rgba(30, 41, 59, 0.15);
+}
+
+    header h1 {
+        font-size: 25px;
+        font-weight: 700;
+        letter-spacing: -0.5px;
+    }
+
+/* Main layout */
+.container {
+    max-width: 1400px;
+    margin: 35px auto;
+    padding: 0 28px;
+}
+
+.welcome {
+    margin-bottom: 30px;
+}
+
+    .welcome h2 {
+        color: var(--text-main);
+        font-size: 30px;
+        font-weight: 700;
+    }
+
+    .welcome p {
+        color: var(--text-muted);
+    }
+
+/* Statistic cards */
+.card {
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 27px;
+    box-shadow: var(--shadow);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+    .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 14px 30px rgba(30, 41, 59, 0.10);
+    }
+
+    .card h3 {
+        color: var(--text-muted);
+        font-size: 14px;
+        font-weight: 600;
+    }
+
+    .card p {
+        color: var(--primary);
+        font-size: 34px;
+        font-weight: 750;
+    }
+
+/* Content panels */
+.panel,
+#studentProfileSection {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 28px;
+    margin-bottom: 26px;
+    box-shadow: var(--shadow);
+}
+
+    .panel h2,
+    .panel h3,
+    #studentProfileSection h2 {
+        color: var(--text-main);
+        font-weight: 700;
+    }
+
+/* Buttons */
+button {
+    background: var(--primary);
+    border-radius: 9px;
+    padding: 11px 19px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+    button:hover {
+        background: var(--primary-dark);
+        transform: translateY(-1px);
+    }
+
+    button:focus-visible,
+    input:focus-visible,
+    select:focus-visible,
+    textarea:focus-visible {
+        outline: 3px solid rgba(79, 70, 229, 0.2);
+        outline-offset: 2px;
+    }
+
+    button:disabled {
+        opacity: 0.6;
+        cursor: not-allowed;
+        transform: none;
+    }
+
+/* Profile information */
+.profile-details div {
+    background: #f8faff;
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--primary);
+    border-radius: 10px;
+    padding: 18px;
+}
+
+.profile-details strong {
+    color: var(--primary);
+}
+
+/* Forms */
+#codeSubmissionForm input,
+#codeSubmissionForm select,
+#codeSubmissionForm textarea,
+#codingPractice select,
+#codingPractice textarea,
+#editProfileForm input,
+#changePasswordSection input {
+    border: 1px solid #dbe2ef;
+    border-radius: 9px;
+    background: #fbfcff;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+    #codeSubmissionForm input:focus,
+    #codeSubmissionForm select:focus,
+    #codeSubmissionForm textarea:focus,
+    #codingPractice select:focus,
+    #codingPractice textarea:focus,
+    #editProfileForm input:focus,
+    #changePasswordSection input:focus {
+        border-color: var(--primary);
+        box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.10);
+        outline: none;
+    }
+
+/* Code editor areas */
+#codeSubmissionForm textarea,
+#codingPractice textarea {
+    background: #111827;
+    color: #e5e7eb;
+    border: 1px solid #293548;
+    border-radius: 11px;
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* Submission and practice cards */
+.submission-item,
+.skill-item,
+#practiceQuestion,
+#practiceResult,
+.review-output {
+    border-radius: 12px;
+    border: 1px solid var(--border);
+}
+
+.submission-item {
+    background: #f9faff;
+    padding: 20px;
+}
+
+.review-output {
+    background: #f3f4ff;
+    border-left: 4px solid var(--primary);
+}
+
+/* Progress bars */
+.progress-track {
+    height: 11px;
+    background: #e8eaf5;
+    border-radius: 20px;
+}
+
+.progress-bar {
+    background: linear-gradient(90deg, #4f46e5, #818cf8);
+    border-radius: 20px;
+}
+
+/* Analytics */
+.chart-container {
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+}
+
+.performance-card,
+#practiceHistory .stat-card {
+    background: #f7f8ff;
+    border: 1px solid var(--border);
+    border-radius: 13px;
+}
+
+    .performance-card p,
+    #practiceHistory .stat-card p {
+        color: var(--primary-dark);
+    }
+
+/* Header actions */
+.header-actions {
+    gap: 12px;
+}
+
+#logoutButton {
+    background: #dc3545;
+}
+
+    #logoutButton:hover {
+        background: #b42332;
+    }
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Mobile layout */
+@media (max-width: 768px) {
+    .container {
+        margin: 22px auto;
+        padding: 0 15px;
+    }
+
+    header {
+        padding: 17px 20px;
+    }
+
+        header h1 {
+            font-size: 21px;
+        }
+
+    .welcome h2 {
+        font-size: 24px;
+    }
+
+    .panel,
+    #studentProfileSection {
+        padding: 19px;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .card {
+        padding: 17px;
+    }
+
+        .card p {
+            font-size: 27px;
+        }
+
+    .header-actions {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 480px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-actions {
+        flex-direction: column;
+    }
+
+        .profile-actions button {
+            width: 100%;
+        }
+}
+
+/* Dashboard navigation */
+.dashboard-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 22px 0;
+    padding: 13px;
+    background: #fff;
+    border: 1px solid #e5eaf3;
+    border-radius: 12px;
+}
+
+    .dashboard-nav a {
+        text-decoration: none;
+        color: #475569;
+        font-weight: 600;
+        padding: 9px 14px;
+        border-radius: 8px;
+    }
+
+        .dashboard-nav a:hover {
+            background: #eef2ff;
+            color: #4338ca;
+        }
+
+/* Quick action cards */
+.quick-actions {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    margin: 22px 0 30px;
+}
+
+.action-card {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 22px;
+    background: white;
+    border: 1px solid #e5eaf3;
+    border-radius: 14px;
+    text-decoration: none;
+    color: #172033;
+    box-shadow: 0 5px 18px rgba(30, 41, 59, 0.05);
+    transition: 0.2s ease;
+}
+
+    .action-card:hover {
+        transform: translateY(-4px);
+        border-color: #818cf8;
+        box-shadow: 0 10px 25px rgba(79, 70, 229, 0.10);
+    }
+
+    .action-card span {
+        font-size: 28px;
+    }
+
+    .action-card strong {
+        font-size: 17px;
+    }
+
+    .action-card small {
+        color: #64748b;
+    }
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 25px;
+}
+
+@media (max-width: 650px) {
+    .quick-actions {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Personalized learning recommendation */
+
+.recommendation-panel {
+    background: linear-gradient(135deg, #ffffff, #eef2ff);
+    border: 1px solid #c7d2fe;
+}
+
+    .recommendation-panel h2 {
+        color: #312e81;
+        margin-bottom: 12px;
+    }
+
+#recommendationMessage {
+    color: #475569;
+    margin-bottom: 18px;
+}
+
+#recommendationDetails {
+    padding: 18px;
+    background: white;
+    border-radius: 12px;
+    border: 1px solid #e0e7ff;
+    margin-bottom: 18px;
+}
+
+    #recommendationDetails h3 {
+        color: #4338ca;
+        margin-bottom: 8px;
+    }
+
+    #recommendationDetails p {
+        color: #475569;
+        margin-top: 5px;
+    }
+
+.recommendation-button {
+    display: inline-block;
+    padding: 11px 18px;
+    background: #4f46e5;
+    color: white;
+    text-decoration: none;
+    border-radius: 9px;
+    font-weight: 600;
+}
+
+    .recommendation-button:hover {
+        background: #3730a3;
+    }
+
+/* Coding workspace improvements */
+
+#codeSubmissionForm {
+    gap: 15px;
+}
+
+    #codeSubmissionForm label {
+        font-size: 14px;
+        font-weight: 700;
+    }
+
+#loadStarterTemplate {
+    align-self: flex-start;
+    background: #e0e7ff;
+    color: #3730a3;
+    border: 1px solid #c7d2fe;
+    margin-top: 5px;
+}
+
+    #loadStarterTemplate:hover {
+        background: #c7d2fe;
+    }
+
+#code {
+    min-height: 320px;
+    tab-size: 4;
+    white-space: pre;
+    overflow: auto;
+}
+
+#reviewResult {
+    margin-top: 20px;
+    padding: 20px;
+    background: #f8faff;
+    border: 1px solid #dbe4ff;
+    border-radius: 12px;
+    line-height: 1.8;
+}
+
+    #reviewResult h2 {
+        color: #4338ca;
+        font-size: 27px;
+        margin: 12px 0;
+    }
+
+    #reviewResult h3 {
+        color: #172554;
+        margin-bottom: 12px;
+    }
+
+/* =================================
+   AI REVIEW SCORECARD
+================================= */
+
+.review-scorecard {
+    margin-top: 22px;
+    padding: 24px;
+    background: #ffffff;
+    border: 1px solid #e0e7ff;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(30, 41, 59, 0.06);
+}
+
+    .review-scorecard > h3 {
+        color: #172554;
+        font-size: 21px;
+        margin-bottom: 22px;
+    }
+
+.score-section {
+    text-align: center;
+    padding: 24px;
+    background: #eef2ff;
+    border-radius: 14px;
+    margin-bottom: 20px;
+}
+
+.score-number {
+    font-size: 44px;
+    font-weight: 800;
+    color: #4338ca;
+}
+
+.score-section p {
+    color: #475569;
+    margin: 8px 0 18px;
+}
+
+.review-progress-track {
+    width: 100%;
+    height: 13px;
+    background: #dbe3f5;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.review-progress-bar {
+    height: 100%;
+    background: linear-gradient(90deg, #4f46e5, #818cf8);
+    border-radius: 20px;
+    transition: width 0.6s ease;
+}
+
+.review-feedback {
+    padding: 18px;
+    margin-top: 14px;
+    border-radius: 11px;
+    border-left: 4px solid #64748b;
+    background: #f8fafc;
+}
+
+    .review-feedback h4 {
+        margin-bottom: 8px;
+        color: #172554;
+        font-size: 16px;
+    }
+
+    .review-feedback p {
+        color: #475569;
+        line-height: 1.7;
+        overflow-wrap: anywhere;
+    }
+
+    .review-feedback.strengths {
+        border-left-color: #16a34a;
+        background: #f0fdf4;
+    }
+
+    .review-feedback.improvements {
+        border-left-color: #d97706;
+        background: #fffbeb;
+    }
+
+    .review-feedback.feedback {
+        border-left-color: #4f46e5;
+        background: #eef2ff;
+    }
+
+@media (max-width: 600px) {
+    .review-scorecard {
+        padding: 16px;
+    }
+
+    .score-number {
+        font-size: 36px;
+    }
+}
+
+/* Coding Practice Section - Updated Styling */
+#practice-section {
+    padding: 30px;
+    margin: 25px 0;
+    background: #ffffff;
+    border: 1px solid #e5eaf3;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(30, 41, 59, 0.06);
+}
+
+    #practice-section h2 {
+        color: #172554;
+        margin-bottom: 10px;
+    }
+
+    #practice-section label {
+        display: block;
+        margin: 18px 0 8px;
+        font-weight: 600;
+        color: #334155;
+    }
+
+    #practice-section select,
+    #practice-section textarea {
+        display: block;
+        width: 100%;
+        padding: 12px;
+        margin: 8px 0 15px;
+        border: 1px solid #cbd5e1;
+        border-radius: 9px;
+        font-size: 15px;
+        box-sizing: border-box;
+    }
+
+    #practice-section textarea {
+        min-height: 220px;
+        resize: vertical;
+        font-family: Consolas, monospace;
+        line-height: 1.6;
+    }
+
+    #practice-section button {
+        margin: 10px 8px 10px 0;
+    }
+
+#practiceQuestion,
+#practiceResult {
+    padding: 16px;
+    margin: 15px 0;
+    background: #f1f5ff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+}
+
+/* Professional Dark Coding Editor */
+#practice-section #practiceCode {
+    background: #111827;
+    color: #e5e7eb;
+    border: 2px solid #374151;
+    border-radius: 12px;
+    padding: 20px;
+    min-height: 320px;
+    width: 100%;
+    box-sizing: border-box;
+    font-family: "Consolas", "Courier New", monospace;
+    font-size: 15px;
+    line-height: 1.7;
+    resize: vertical;
+    tab-size: 4;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+    /* Editor focus effect */
+    #practice-section #practiceCode:focus {
+        border-color: #818cf8;
+        box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.18);
+    }
+
+    /* Placeholder */
+    #practice-section #practiceCode::placeholder {
+        color: #9ca3af;
+    }
+
+    /* Editor selection */
+    #practice-section #practiceCode::selection {
+        background: #4f46e5;
+        color: #ffffff;
+    }
+
+/* Back to Top Button */
+#backToTop {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    background: #4f46e5;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    z-index: 9999;
+    transition: all 0.3s ease;
+}
+
+    #backToTop:hover {
+        background: #3730a3;
+        transform: translateY(-4px);
+    }
+
+/* =====================================
+   CHANGE PASSWORD - PROFESSIONAL DESIGN
+===================================== */
+
+#changePasswordSection {
+    max-width: 100%;
+    padding: 30px;
+    margin: 30px 0;
+    border-radius: 18px;
+}
+
+    #changePasswordSection h2 {
+        font-size: 24px;
+        font-weight: 700;
+        color: #172554;
+        margin-bottom: 8px;
+    }
+
+    #changePasswordSection > p:first-of-type {
+        color: #64748b;
+        font-size: 15px;
+        margin-bottom: 25px;
+    }
+
+#changePasswordForm {
+    max-width: 520px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+    #changePasswordForm label {
+        font-size: 15px;
+        font-weight: 600;
+        color: #334155;
+        margin-top: 8px;
+    }
+
+    #changePasswordForm input {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 13px 15px;
+        border: 1px solid #dbe3ef;
+        border-radius: 10px;
+        background: #f8fafc;
+        font-size: 15px;
+        transition: 0.2s ease;
+    }
+
+        #changePasswordForm input:focus {
+            outline: none;
+            border-color: #4f46e5;
+            background: #ffffff;
+            box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.12);
+        }
+
+#changePasswordButton {
+    width: fit-content;
+    margin-top: 12px;
+    padding: 13px 24px;
+    border: none;
+    border-radius: 9px;
+    background: #4338ca;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+    #changePasswordButton:hover {
+        background: #3730a3;
+        transform: translateY(-2px);
+    }
+
+#passwordUpdateMessage {
+    margin-top: 15px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* =========================================
+   PERFORMANCE ANALYTICS - PROFESSIONAL UI
+========================================= */
+
+#analytics-section {
+    padding: 30px;
+    margin: 30px 0;
+    border-radius: 18px;
+}
+
+    #analytics-section > h3:first-child {
+        font-size: 24px;
+        color: #172554;
+        margin-bottom: 25px;
+    }
+
+    /* Score cards */
+    #analytics-section .cards {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+        margin-bottom: 30px;
+    }
+
+        #analytics-section .cards .card {
+            background: linear-gradient(135deg, #eef2ff, #ffffff);
+            border: 1px solid #dbeafe;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.04);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+            #analytics-section .cards .card:hover {
+                transform: translateY(-4px);
+                box-shadow: 0 10px 22px rgba(79, 70, 229, 0.10);
+            }
+
+            #analytics-section .cards .card h3 {
+                color: #475569;
+                font-size: 16px;
+                margin-bottom: 15px;
+            }
+
+            #analytics-section .cards .card p {
+                color: #4f46e5;
+                font-size: 34px;
+                font-weight: 800;
+                margin: 0;
+            }
+
+    /* Analytics subsection headings */
+    #analytics-section > h3:not(:first-child) {
+        color: #172554;
+        font-size: 19px;
+        margin-top: 28px;
+        margin-bottom: 15px;
+    }
+
+/* Topic and recent performance containers */
+#topicPerformance,
+#recentPerformance {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 18px;
+    color: #334155;
+    line-height: 1.8;
+}
+
+/* Responsive layout */
+@media (max-width: 650px) {
+    #analytics-section {
+        padding: 18px;
+    }
+
+        #analytics-section .cards {
+            grid-template-columns: 1fr;
+        }
+
+            #analytics-section .cards .card p {
+                font-size: 28px;
+            }
+}
+
+/* Topic-wise Analytics Cards */
+
+.analytics-topic-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 14px;
+    transition: 0.2s ease;
+}
+
+    .analytics-topic-card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 6px 16px rgba(0, 0, 0, 0.07);
+    }
+
+    .analytics-topic-card h4 {
+        color: #1e293b;
+        font-size: 16px;
+        margin: 0 0 10px;
+    }
+
+    .analytics-topic-card p {
+        color: #64748b;
+        font-size: 14px;
+        margin: 8px 0;
+    }
+
+.analytics-progress-track {
+    width: 100%;
+    height: 10px;
+    background: #e2e8f0;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.analytics-progress-bar {
+    height: 100%;
+    background: linear-gradient(90deg, #6366f1, #4338ca);
+    border-radius: 20px;
+    transition: width 0.5s ease;
+}
+
+/* =====================================
+   RECENT REVIEW SCORE CARDS
+===================================== */
+
+.recent-review-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 14px;
+    transition: 0.2s ease;
+}
+
+    .recent-review-card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 6px 16px rgba(0, 0, 0, 0.07);
+    }
+
+.recent-review-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+    .recent-review-header h4 {
+        color: #1e293b;
+        font-size: 16px;
+        margin: 0;
+    }
+
+.recent-review-score {
+    color: #4338ca;
+    font-size: 16px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.recent-review-track {
+    width: 100%;
+    height: 10px;
+    background: #e2e8f0;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.recent-review-bar {
+    height: 100%;
+    border-radius: 20px;
+    transition: width 0.5s ease;
+}
+
+/* =========================================
+   DASHBOARD OVERVIEW - STATISTIC CARDS
+========================================= */
+
+#overview {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+    margin: 25px 0;
+}
+
+    #overview .card {
+        position: relative;
+        padding: 25px 22px;
+        min-height: 145px;
+        background: linear-gradient(145deg, #ffffff, #f5f7ff);
+        border: 1px solid #e0e7ff;
+        border-radius: 16px;
+        box-shadow: 0 5px 18px rgba(30, 41, 59, 0.05);
+        transition: transform 0.25s ease, box-shadow 0.25s ease;
+        overflow: hidden;
+    }
+
+        #overview .card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 5px;
+            height: 100%;
+            background: #4f46e5;
+        }
+
+        #overview .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 25px rgba(79, 70, 229, 0.12);
+        }
+
+        #overview .card h3 {
+            color: #64748b;
+            font-size: 15px;
+            font-weight: 600;
+            margin: 0 0 20px;
+        }
+
+        #overview .card p {
+            color: #4338ca;
+            font-size: 34px;
+            font-weight: 800;
+            margin: 0;
+        }
+
+/* Responsive design */
+@media (max-width: 1000px) {
+    #overview {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 550px) {
+    #overview {
+        grid-template-columns: 1fr;
+    }
+
+        #overview .card {
+            min-height: 110px;
+        }
+}
+
+/* STICKY DASHBOARD NAVIGATION */
+
+.dashboard-nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 12px 18px;
+    margin: 20px 0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+    .dashboard-nav a {
+        display: inline-block;
+        padding: 12px 16px;
+        border-radius: 9px;
+        color: #334155;
+        font-weight: 600;
+        text-decoration: none;
+        transition: 0.2s ease;
+    }
+
+        .dashboard-nav a:hover {
+            background: #eef2ff;
+            color: #4338ca;
+        }
+
+        .dashboard-nav a.active {
+            background: #4338ca;
+            color: #ffffff;
+        }
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+@media (max-width: 650px) {
+    .dashboard-nav {
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+}
+
+/* DASHBOARD QUICK SEARCH */
+
+.dashboard-search {
+    position: relative;
+    max-width: 700px;
+    margin: 20px 0;
+    z-index: 100;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 18px;
+    background: #ffffff;
+    border: 1px solid #dbe3ef;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+    .search-box span {
+        font-size: 20px;
+    }
+
+    .search-box input {
+        width: 100%;
+        border: none;
+        outline: none;
+        background: transparent;
+        font-size: 15px;
+        color: #1e293b;
+    }
+
+    .search-box:focus-within {
+        border-color: #6366f1;
+        box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.12);
+    }
+
+.search-results {
+    display: none;
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    right: 0;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.10);
+    overflow: hidden;
+}
+
+    .search-results.active {
+        display: block;
+    }
+
+.search-result-item {
+    display: block;
+    width: 100%;
+    padding: 13px 18px;
+    border: none;
+    border-bottom: 1px solid #f1f5f9;
+    background: #ffffff;
+    text-align: left;
+    color: #334155;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+    .search-result-item:hover {
+        background: #eef2ff;
+        color: #4338ca;
+    }
+
+/* THEME TOGGLE BUTTON */
+
+.welcome {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.theme-toggle {
+    padding: 11px 18px;
+    border: 1px solid #dbe3ef;
+    border-radius: 10px;
+    background: #ffffff;
+    color: #1e293b;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+    .theme-toggle:hover {
+        background: #eef2ff;
+        transform: translateY(-2px);
+    }
+
+
+/* ==========================================
+   CODEMENTORAI - COMPLETE DARK THEME
+========================================== */
+
+body.dark-mode {
+    background: #0b1120;
+    color: #e2e8f0;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+    /* Main sections and panels */
+    body.dark-mode .panel,
+    body.dark-mode .dashboard-nav,
+    body.dark-mode .action-card,
+    body.dark-mode .card,
+    body.dark-mode .analytics-topic-card,
+    body.dark-mode .recent-review-card,
+    body.dark-mode .submission-item,
+    body.dark-mode #topicPerformance,
+    body.dark-mode #recentPerformance,
+    body.dark-mode #skillsProgress,
+    body.dark-mode .skill-item,
+    body.dark-mode .dashboard-search .search-box,
+    body.dark-mode .dashboard-search .search-results {
+        background: #172033;
+        color: #e2e8f0;
+        border-color: #334155;
+    }
+
+    /* Welcome section */
+    body.dark-mode .welcome h2,
+    body.dark-mode .welcome p {
+        color: #f1f5f9;
+    }
+
+    /* All headings */
+    body.dark-mode h1,
+    body.dark-mode h2,
+    body.dark-mode h3,
+    body.dark-mode h4,
+    body.dark-mode strong {
+        color: #f1f5f9;
+    }
+
+    /* Paragraphs and labels */
+    body.dark-mode p,
+    body.dark-mode label,
+    body.dark-mode small {
+        color: #cbd5e1;
+    }
+
+    /* Navigation */
+    body.dark-mode .dashboard-nav a {
+        color: #cbd5e1;
+    }
+
+        body.dark-mode .dashboard-nav a:hover {
+            background: #273449;
+            color: #a5b4fc;
+        }
+
+        body.dark-mode .dashboard-nav a.active {
+            background: #4f46e5;
+            color: #ffffff;
+        }
+
+    /* Forms and inputs */
+    body.dark-mode input,
+    body.dark-mode select,
+    body.dark-mode textarea {
+        background: #0f172a;
+        color: #f8fafc;
+        border: 1px solid #475569;
+    }
+
+        body.dark-mode input::placeholder,
+        body.dark-mode textarea::placeholder {
+            color: #94a3b8;
+        }
+
+    /* Search */
+    body.dark-mode .search-box input {
+        background: transparent;
+        color: #f8fafc;
+    }
+
+    body.dark-mode .search-result-item {
+        background: #172033;
+        color: #e2e8f0;
+        border-color: #334155;
+    }
+
+        body.dark-mode .search-result-item:hover {
+            background: #273449;
+        }
+
+    /* Score cards */
+    body.dark-mode #overview .card {
+        background: #172033;
+        border-color: #334155;
+    }
+
+        body.dark-mode #overview .card h3 {
+            color: #cbd5e1;
+        }
+
+        body.dark-mode #overview .card p {
+            color: #a5b4fc;
+        }
+
+    /* Progress bars */
+    body.dark-mode .analytics-progress-track,
+    body.dark-mode .recent-review-track,
+    body.dark-mode .progress-track {
+        background: #334155;
+    }
+
+    /* Code editor */
+    body.dark-mode #practiceCode,
+    body.dark-mode #code {
+        background: #080e1b;
+        color: #e2e8f0;
+        border-color: #475569;
+    }
+
+    /* Learning recommendation */
+    body.dark-mode .recommendation,
+    body.dark-mode #recommendationDetails {
+        background: #172033;
+        color: #e2e8f0;
+        border-color: #334155;
+    }
+
+    /* Theme button */
+    body.dark-mode .theme-toggle {
+        background: #273449;
+        color: #ffffff;
+        border-color: #475569;
+    }
+
+    /* Footer */
+    body.dark-mode footer {
+        background: #101827;
+        color: #cbd5e1;
+        border-color: #334155;
+    }
+
+    /* Back to top */
+    body.dark-mode #backToTop {
+        background: #6366f1;
+        color: #ffffff;
+    }
+
+    /* =====================================
+   DARK MODE - PROFILE SECTION
+===================================== */
+
+    body.dark-mode #studentProfileSection {
+        background: #172033;
+        color: #e2e8f0;
+        border: 1px solid #334155;
+    }
+
+        body.dark-mode #studentProfileSection .profile-details {
+            background: #101a2c;
+            border: 1px solid #334155;
+            border-radius: 12px;
+            padding: 20px;
+        }
+
+            body.dark-mode #studentProfileSection .profile-details > div {
+                padding: 13px 10px;
+                border-bottom: 1px solid #334155;
+                color: #cbd5e1;
+            }
+
+                body.dark-mode #studentProfileSection .profile-details > div:last-child {
+                    border-bottom: none;
+                }
+
+            body.dark-mode #studentProfileSection .profile-details strong {
+                color: #a5b4fc;
+            }
+
+            body.dark-mode #studentProfileSection .profile-details span {
+                color: #e2e8f0;
+            }
+
+        body.dark-mode #studentProfileSection button {
+            background: #4f46e5;
+            color: #ffffff;
+            border: none;
+        }
+
+            body.dark-mode #studentProfileSection button:hover {
+                background: #4338ca;
+            }
+
+    /* =====================================
+   DARK MODE - SUBMISSION HISTORY
+===================================== */
+
+    body.dark-mode #submissions-section {
+        background: #172033;
+        color: #e2e8f0;
+        border: 1px solid #334155;
+    }
+
+    body.dark-mode #recentSubmissions {
+        color: #cbd5e1;
+    }
+
+        body.dark-mode #recentSubmissions > * {
+            background: #101a2c;
+            color: #e2e8f0;
+            border: 1px solid #334155;
+            border-radius: 12px;
+            padding: 16px;
+            margin: 12px 0;
+        }
+
+        body.dark-mode #recentSubmissions strong,
+        body.dark-mode #recentSubmissions h3,
+        body.dark-mode #recentSubmissions h4 {
+            color: #a5b4fc;
+        }
+
+        body.dark-mode #recentSubmissions p,
+        body.dark-mode #recentSubmissions span {
+            color: #cbd5e1;
+        }
+
+/* Dark mode - Performance Analytics Charts */
+
+#performanceCharts .chart-container {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 22px;
+    margin: 22px 0;
+    min-height: 340px;
+    position: relative;
+    transition: background 0.3s ease, border-color 0.3s ease;
+}
+
+body.dark-mode #performanceCharts .chart-container {
+    background: #172033;
+    border-color: #334155;
+}
+
+    body.dark-mode #performanceCharts .chart-container h3 {
+        color: #f1f5f9;
+    }
+
+body.dark-mode #performanceCharts .performance-card {
+    background: #172033;
+    color: #e2e8f0;
+    border: 1px solid #334155;
+}
+
+    body.dark-mode #performanceCharts .performance-card h3 {
+        color: #cbd5e1;
+    }
+
+    body.dark-mode #performanceCharts .performance-card p {
+        color: #a5b4fc;
+    }
+
+/* =========================================
+   CODEMENTORAI - DARK MODE FINAL FIXES
+========================================= */
+
+/* Student profile inputs */
+body.dark-mode #studentProfileSection input {
+    background: #0f172a !important;
+    color: #f1f5f9 !important;
+    border: 1px solid #475569 !important;
+}
+
+    body.dark-mode #studentProfileSection input::placeholder {
+        color: #94a3b8 !important;
+    }
+
+/* Practice history cards */
+body.dark-mode #practiceHistory,
+body.dark-mode #practiceHistory .stats-container,
+body.dark-mode #practiceHistory .stat-card {
+    background: #172033 !important;
+    color: #e2e8f0 !important;
+    border-color: #334155 !important;
+}
+
+    body.dark-mode #practiceHistory .submission-item {
+        background: #101a2c !important;
+        color: #e2e8f0 !important;
+        border: 1px solid #334155 !important;
+        border-radius: 12px;
+        padding: 18px;
+        margin: 14px 0;
+    }
+
+        body.dark-mode #practiceHistory .submission-item h3 {
+            color: #a5b4fc !important;
+        }
+
+        body.dark-mode #practiceHistory .submission-item p {
+            color: #cbd5e1 !important;
+        }
+
+/* Performance summary cards */
+body.dark-mode #performanceCharts .performance-card {
+    background: #172033 !important;
+    color: #e2e8f0 !important;
+    border: 1px solid #334155 !important;
+}
+
+    body.dark-mode #performanceCharts .performance-card h3 {
+        color: #cbd5e1 !important;
+    }
+
+    body.dark-mode #performanceCharts .performance-card p {
+        color: #a5b4fc !important;
+    }
+
+/* Chart containers */
+body.dark-mode #performanceCharts .chart-container {
+    background: #172033 !important;
+    border: 1px solid #334155 !important;
+}
+
+body.dark-mode #performanceCharts canvas {
+    background: transparent !important;
+}
+
+/* =========================================
+   DARK MODE - FORM AND PRACTICE FIX
+========================================= */
+
+/* Change Password */
+body.dark-mode #changePasswordSection input {
+    background: #0f172a !important;
+    color: #f1f5f9 !important;
+    border: 1px solid #475569 !important;
+}
+
+    body.dark-mode #changePasswordSection input::placeholder {
+        color: #94a3b8 !important;
+    }
+
+/* Coding Practice main panel */
+body.dark-mode #practice-section {
+    background: #172033 !important;
+    color: #e2e8f0 !important;
+    border: 1px solid #334155 !important;
+}
+
+    /* Practice dropdowns and editor */
+    body.dark-mode #practice-section select,
+    body.dark-mode #practice-section textarea {
+        background: #0f172a !important;
+        color: #f1f5f9 !important;
+        border: 1px solid #475569 !important;
+    }
+
+        body.dark-mode #practice-section select option {
+            background: #172033;
+            color: #f1f5f9;
+        }
+
+        body.dark-mode #practice-section textarea::placeholder {
+            color: #94a3b8 !important;
+        }
+
+/* Practice question area */
+body.dark-mode #practiceQuestion {
+    background: #101a2c;
+    color: #e2e8f0;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 18px;
+}
+
+/* Practice result */
+body.dark-mode #practiceResult {
+    background: #101a2c;
+    color: #e2e8f0;
+    border-radius: 12px;
+    padding: 15px;
+    margin-top: 15px;
+}
+
+/* Practice headings and text */
+body.dark-mode #practice-section h2,
+body.dark-mode #practice-section h3,
+body.dark-mode #practice-section h4 {
+    color: #f1f5f9 !important;
+}
+
+body.dark-mode #practice-section p,
+body.dark-mode #practice-section label {
+    color: #cbd5e1 !important;
+}
+
+/* FIX: Student Profile in Dark Mode */
+
+body.dark-mode #studentProfileSection {
+    background: #172033 !important;
+    color: #f1f5f9 !important;
+}
+
+    body.dark-mode #studentProfileSection .profile-details {
+        background: #101a2c !important;
+        border: 1px solid #334155 !important;
+    }
+
+        body.dark-mode #studentProfileSection .profile-details > div {
+            background: #1e293b !important;
+            border: 1px solid #334155 !important;
+            border-left: 4px solid #6366f1 !important;
+            border-radius: 10px !important;
+            padding: 16px !important;
+        }
+
+        body.dark-mode #studentProfileSection .profile-details strong {
+            color: #a5b4fc !important;
+        }
+
+        body.dark-mode #studentProfileSection .profile-details span {
+            color: #e2e8f0 !important;
+        }
+
+/* =========================================
+   DARK MODE - SUBMIT CODE SECTION
+========================================= */
+
+body.dark-mode #code-workspace {
+    background: #172033 !important;
+    color: #e2e8f0 !important;
+    border: 1px solid #334155 !important;
+}
+
+    body.dark-mode #code-workspace h3,
+    body.dark-mode #code-workspace h2,
+    body.dark-mode #code-workspace label {
+        color: #f1f5f9 !important;
+    }
+
+    /* Programming language dropdown and topic input */
+    body.dark-mode #code-workspace input,
+    body.dark-mode #code-workspace select {
+        background: #0f172a !important;
+        color: #f8fafc !important;
+        border: 1px solid #475569 !important;
+    }
+
+        body.dark-mode #code-workspace input::placeholder {
+            color: #94a3b8 !important;
+        }
+
+        body.dark-mode #code-workspace select option {
+            background: #172033;
+            color: #f8fafc;
+        }
+
+    /* Starter code button */
+    body.dark-mode #code-workspace #loadStarterTemplate {
+        background: #4f46e5 !important;
+        color: #ffffff !important;
+        border: 1px solid #6366f1 !important;
+    }
+
+        body.dark-mode #code-workspace #loadStarterTemplate:hover {
+            background: #4338ca !important;
+        }
+
+    /* Keep code editor dark and readable */
+    body.dark-mode #code-workspace #code {
+        background: #080e1b !important;
+        color: #e2e8f0 !important;
+        border: 1px solid #475569 !important;
+    }
+
+    /* Submit button */
+    body.dark-mode #code-workspace button[type="submit"] {
+        background: #4f46e5 !important;
+        color: #ffffff !important;
+    }
+
+/* PERFORMANCE ANALYTICS - DARK MODE FIX */
+
+body.dark-mode #analytics-section {
+    background: #172033 !important;
+    color: #e2e8f0 !important;
+}
+
+    body.dark-mode #analytics-section h3 {
+        color: #f1f5f9 !important;
+    }
+
+    /* Highest and Lowest Score cards */
+    body.dark-mode #analytics-section .cards {
+        background: transparent !important;
+    }
+
+        body.dark-mode #analytics-section .cards .card {
+            background: #101a2c !important;
+            border: 1px solid #334155 !important;
+            color: #e2e8f0 !important;
+            box-shadow: none !important;
+        }
+
+            body.dark-mode #analytics-section .cards .card h3 {
+                color: #cbd5e1 !important;
+            }
+
+            body.dark-mode #analytics-section .cards .card p {
+                color: #a5b4fc !important;
+            }
+
+    /* Topic-wise and recent review headings */
+    body.dark-mode #analytics-section h4 {
+        color: #f1f5f9 !important;
+    }
+
+/* CHANGE PASSWORD - TEXT VISIBILITY */
+
+body.dark-mode #changePasswordSection h2 {
+    color: #f8fafc !important;
+}
+
+body.dark-mode #changePasswordSection > p {
+    color: #cbd5e1 !important;
+}
+
+body.dark-mode #changePasswordSection label {
+    color: #e2e8f0 !important;
+    font-weight: 600;
+}
+
+body.dark-mode #changePasswordSection input {
+    color: #f8fafc !important;
+    background: #0f172a !important;
+}
+
+body.dark-mode #changePasswordSection button {
+    color: #ffffff !important;
+    background: #4f46e5 !important;
+}
+
+/* DARK MODE - LEARNING RECOMMENDATION */
+
+body.dark-mode .recommendation-panel {
+    background: #172033 !important;
+    border: 1px solid #334155 !important;
+}
+
+    body.dark-mode .recommendation-panel h2 {
+        color: #f8fafc !important;
+    }
+
+    body.dark-mode .recommendation-panel p {
+        color: #cbd5e1 !important;
+    }
+
+body.dark-mode #recommendationDetails h3 {
+    color: #a5b4fc !important;
+}
+
+body.dark-mode #recommendationDetails p {
+    color: #cbd5e1 !important;
+}
+
+body.dark-mode .recommendation-button {
+    background: #4f46e5 !important;
+    color: #ffffff !important;
+}
+
+/* DARK MODE - DASHBOARD SEARCH */
+
+body.dark-mode .dashboard-search .search-box {
+    background: #172033 !important;
+    border: 1px solid #334155 !important;
+}
+
+body.dark-mode .dashboard-search input {
+    background: transparent !important;
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+    color: #f8fafc !important;
+    width: 100%;
+}
+
+    body.dark-mode .dashboard-search input::placeholder {
+        color: #94a3b8 !important;
+    }
+
+body.dark-mode .dashboard-search .search-box:focus-within {
+    border-color: #818cf8 !important;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15) !important;
+}
+
+/* ==========================================
+   CODEMENTORAI - RESPONSIVE DESIGN
+========================================== */
+
+/* Tablet */
+@media (max-width: 900px) {
+    .container {
+        width: 94%;
+        max-width: 100%;
+    }
+
+    .quick-actions {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #overview {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .dashboard-nav {
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        padding: 18px;
+    }
+
+    .header-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        width: 100%;
+    }
+
+    .welcome {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .quick-actions {
+        grid-template-columns: 1fr;
+    }
+
+    #overview {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-nav {
+        display: flex;
+        overflow-x: auto;
+        gap: 6px;
+        padding: 8px;
+    }
+
+        .dashboard-nav a {
+            flex-shrink: 0;
+            padding: 10px 13px;
+        }
+
+    .dashboard-search {
+        max-width: 100%;
+    }
+
+    #studentProfileSection .profile-details {
+        grid-template-columns: 1fr;
+    }
+
+    #code-workspace textarea,
+    #practice-section textarea {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    #performanceCharts .chart-container {
+        min-height: 280px;
+        padding: 12px;
+    }
+
+    .panel {
+        padding: 18px;
+    }
+}
+
+/* =========================================
+   RESPONSIVE NAVIGATION FIX
+========================================= */
+
+@media (max-width: 900px) {
+    .dashboard-nav {
+        display: flex !important;
+        flex-wrap: nowrap !important;
+        overflow-x: auto !important;
+        overflow-y: hidden !important;
+        white-space: nowrap !important;
+        gap: 6px;
+        scrollbar-width: thin;
+        -webkit-overflow-scrolling: touch;
+    }
+
+        .dashboard-nav a {
+            flex: 0 0 auto !important;
+            white-space: nowrap !important;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+}
+
+/* Smaller mobile screens */
+@media (max-width: 600px) {
+    .dashboard-nav {
+        padding: 8px;
+        border-radius: 10px;
+    }
+
+        .dashboard-nav a {
+            padding: 10px 12px;
+            font-size: 13px;
+        }
+}

@@ -1,0 +1,32 @@
+2026-12-01 22:13:39.465 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:13:39.475 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:13:39.498 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-01 22:13:39.571 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-01 22:13:39.579 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-01 22:13:39.580 +05:30 [INF] Hosting environment: Testing
+2026-12-01 22:13:39.580 +05:30 [INF] Content root path: C:\Users\gstng\Downloads\C#\WebApplication1\WebApplication1
+2026-12-01 22:13:39.580 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost/api/Auth/register - application/json; charset=utf-8 74
+2026-12-01 22:13:39.582 +05:30 [WRN] Failed to determine the https port for redirect.
+2026-12-01 22:13:39.587 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.AuthController.Register (CodeMentorAI)'
+2026-12-01 22:13:39.597 +05:30 [INF] Route matched with {action = "Register", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(CodeMentorAI.DTOs.RegisterRequest) on controller CodeMentorAI.Controllers.AuthController (CodeMentorAI).
+2026-12-01 22:13:39.600 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-12-01 22:13:39.604 +05:30 [INF] Executed action CodeMentorAI.Controllers.AuthController.Register (CodeMentorAI) in 6.712ms
+2026-12-01 22:13:39.605 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.AuthController.Register (CodeMentorAI)'
+2026-12-01 22:13:39.605 +05:30 [INF] HTTP POST /api/Auth/register responded 400 in 22.8904 ms
+2026-12-01 22:13:39.605 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost/api/Auth/register - 400 null application/problem+json; charset=utf-8 24.5422ms
+2026-12-01 22:13:39.606 +05:30 [INF] Application is shutting down...
+2026-12-01 22:13:39.619 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:13:39.627 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:13:39.659 +05:30 [INF] Saved 2 entities to in-memory store.
+2026-12-01 22:13:39.673 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-01 22:13:39.678 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[<>f__AnonymousType17`5[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Double, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Nullable`1[[System.DateTime, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], CodeMentorAI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-12-01 22:13:39.679 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-01 22:13:39.680 +05:30 [INF] Hosting environment: Testing
+2026-12-01 22:13:39.680 +05:30 [INF] Content root path: C:\Users\gstng\Downloads\C#\WebApplication1\WebApplication1
+2026-12-01 22:13:39.680 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost/api/Auth/register - application/json; charset=utf-8 76
+2026-12-01 22:13:39.682 +05:30 [WRN] Failed to determine the https port for redirect.
+2026-12-01 22:13:39.682 +05:30 [INF] HTTP GET /api/StudentSkills responded 200 in 20.8481 ms
+2026-12-01 22:13:39.699 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:13:39.703 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-12-01 22:13:39.705 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:13:39.708 +05:30 [INF] HTTP POST /api/Auth/register responded 400 in 26.2368 ms

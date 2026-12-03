@@ -1,0 +1,489 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <script>
+            if (!sessionStorage.getItem("accessToken")) {
+                window.location.replace("/login.html");
+            }
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeMentorAI - Student Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <header>
+        <h1>CodeMentorAI</h1>
+
+        <div class="header-actions">
+            <button id="refreshDashboard">
+                Refresh Dashboard
+            </button>
+
+            <button id="logoutButton">
+                Logout
+            </button>
+        </div>
+    </header>
+
+
+    <main class="container">
+
+
+
+        <section class="welcome">
+            <div>
+                <h2>Welcome to CodeMentorAI! 👋</h2>
+                <p>Your personal AI coding workspace. Learn, practice, and improve every day.</p>
+            </div>
+
+            <button type="button" id="themeToggle" class="theme-toggle">
+                🌙 Dark Mode
+            </button>
+        </section>
+
+
+        <nav class="dashboard-nav">
+            <a href="#overview">Overview</a>
+            <a href="#code-workspace">Submit Code</a>
+            <a href="#practice-section">Practice</a>
+            <a href="#progress-section">My Progress</a>
+            <a href="#analytics-section">Analytics</a>
+            <a href="#submissions-section">History</a>
+        </nav>
+
+        <!-- Dashboard Quick Search -->
+        <section class="dashboard-search">
+            <div class="search-box">
+                <span>🔍</span>
+                <input type="text"
+                       id="dashboardSearch"
+                       placeholder="Search dashboard sections... (e.g. Practice, Analytics)"
+                       autocomplete="off">
+            </div>
+
+            <div id="searchResults" class="search-results"></div>
+        </section>
+
+
+        <section class="quick-actions">
+            <a href="#code-workspace" class="action-card">
+                <span>💻</span>
+                <strong>Submit Code</strong>
+                <small>Get AI feedback on your code</small>
+            </a>
+
+            <a href="#practice-section" class="action-card">
+                <span>🎯</span>
+                <strong>Start Practice</strong>
+                <small>Solve coding questions</small>
+            </a>
+
+            <a href="#progress-section" class="action-card">
+                <span>📈</span>
+                <strong>Track Progress</strong>
+                <small>Review your learning progress</small>
+            </a>
+        </section>
+
+        <section class="panel recommendation-panel" id="learningRecommendation">
+            <h2>🎯 Your Next Learning Goal</h2>
+            <p id="recommendationMessage">
+                Loading your personalized learning recommendation...
+            </p>
+            <div id="recommendationDetails"></div>
+            <a href="#practice-section" class="recommendation-button">
+                Practice This Topic
+            </a>
+        </section>
+
+
+        <section class="cards" id="overview">
+
+            <div class="card">
+                <h3>Total Submissions</h3>
+                <p id="submissions">0</p>
+            </div>
+
+            <div class="card">
+                <h3>AI Reviews</h3>
+                <p id="reviews">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Average Score</h3>
+                <p id="averageScore">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Skills Learned</h3>
+                <p id="skills">0</p>
+            </div>
+
+        </section>
+
+
+        <!-- Student Profile Section -->
+        <section id="studentProfileSection" class="panel">
+
+            <h2>My Student Profile</h2>
+
+            <!-- Profile Display -->
+            <div class="profile-details" id="profileDisplay">
+
+                <div>
+                    <strong>Student ID:</strong>
+                    <span id="profileStudentId">Loading...</span>
+                </div>
+
+                <div>
+                    <strong>Full Name:</strong>
+                    <span id="profileFullName">Loading...</span>
+                </div>
+
+                <div>
+                    <strong>Email Address:</strong>
+                    <span id="profileEmail">Loading...</span>
+                </div>
+
+                <div>
+                    <strong>Account Created:</strong>
+                    <span id="profileCreatedAt">Loading...</span>
+                </div>
+
+            </div>
+
+            <!-- Edit Profile Button -->
+            <button type="button" id="editProfileButton">
+                Edit Profile
+            </button>
+
+            <!-- Edit Profile Form -->
+            <form id="editProfileForm" style="display: none; margin-top: 20px;">
+
+                <h3>Update Your Profile</h3>
+
+                <label for="editFullName">Full Name</label>
+                <input type="text"
+                       id="editFullName"
+                       maxlength="100"
+                       placeholder="Enter your full name"
+                       required>
+
+                <label for="editEmail">Email Address</label>
+                <input type="email"
+                       id="editEmail"
+                       placeholder="Enter your email address"
+                       required>
+
+                <div class="profile-actions">
+
+                    <button type="submit" id="saveProfileButton">
+                        Save Changes
+                    </button>
+
+                    <button type="button" id="cancelProfileButton">
+                        Cancel
+                    </button>
+
+                </div>
+
+            </form>
+
+            <!-- Profile Update Message -->
+            <p id="profileUpdateMessage"></p>
+
+        </section>
+
+        <section id="changePasswordSection" class="panel">
+            <h2>Change Password</h2>
+            <p>Update your account password securely.</p>
+
+            <form id="changePasswordForm">
+                <label for="currentPassword">Current Password</label>
+                <input type="password"
+                       id="currentPassword"
+                       placeholder="Enter current password"
+                       required>
+
+                <label for="newPassword">New Password</label>
+                <input type="password"
+                       id="newPassword"
+                       placeholder="Enter new password (minimum 8 characters)"
+                       minlength="8"
+                       required>
+
+                <label for="confirmPassword">Confirm New Password</label>
+                <input type="password"
+                       id="confirmPassword"
+                       placeholder="Confirm new password"
+                       minlength="8"
+                       required>
+
+                <button type="submit" id="changePasswordButton">
+                    Update Password
+                </button>
+            </form>
+
+            <p id="passwordUpdateMessage"></p>
+        </section>
+
+
+
+        <section class="panel" id="submissions-section">
+            <h3>Recent Coding Submissions</h3>
+            <div id="recentSubmissions">
+                No submissions loaded yet.
+            </div>
+        </section>
+
+        <section class="panel">
+            <h3>Dashboard Connection</h3>
+            <button type="button" id="loadDashboardButton">
+                Load My Dashboard
+            </button>
+            <p id="status">Please connect your account to load your dashboard.</p>
+        </section>
+
+        <section class="panel" id="analytics-section">
+            <h3>My Performance Analytics</h3>
+
+            <div class="cards">
+                <div class="card">
+                    <h3>Highest Score</h3>
+                    <p id="highestScore">0</p>
+                </div>
+
+                <div class="card">
+                    <h3>Lowest Score</h3>
+                    <p id="lowestScore">0</p>
+                </div>
+            </div>
+
+            <h3>Topic-wise Performance</h3>
+            <div id="topicPerformance">
+                No analytics loaded yet.
+            </div>
+
+            <h3>Recent Review Scores</h3>
+            <div id="recentPerformance">
+                No reviews loaded yet.
+            </div>
+        </section>
+
+        <section class="panel" id="progress-section">
+            <h3>My Learning Progress</h3>
+
+            <div id="skillsProgress">
+                No skill progress loaded yet.
+            </div>
+        </section>
+
+        <section class="panel" id="code-workspace">
+            <h3>Submit Your Code</h3>
+
+            <form id="codeSubmissionForm">
+
+                <label for="language">Programming Language</label>
+                <select id="language" required>
+                    <option value="C#">C#</option>
+                    <option value="Python">Python</option>
+                    <option value="Java">Java</option>
+                    <option value="C++">C++</option>
+                    <option value="JavaScript">JavaScript</option>
+                </select>
+                <button type="button" id="loadStarterTemplate">
+                    Load Starter Code
+                </button>
+
+                <label for="topic">Coding Topic</label>
+                <input type="text"
+                       id="topic"
+                       placeholder="Example: OOP, Arrays, DSA"
+                       required>
+
+                <label for="code">Your Code</label>
+                <textarea id="code"
+                          rows="12"
+                          placeholder="Write or paste your code here..."
+                          required></textarea>
+
+                <button type="submit">Submit Code</button>
+                <div id="reviewSection" style="display: none; margin-top: 20px;">
+                    <button type="button" id="reviewCodeButton">
+                        Review My Code with AI
+                    </button>
+
+                    <div id="reviewResult"></div>
+                    <div id="correctedCodeSection" class="corrected-code-section" style="display: none;">
+                        <h3>AI Suggested Corrected Code</h3>
+
+                        <p id="correctionExplanation"></p>
+
+                        <pre><code id="correctedCode"></code></pre>
+
+                        <button type="button" id="copyCorrectedCode">
+                            Copy Corrected Code
+                        </button>
+                        <button type="button" id="runCorrectedCode">
+                            ▶ Run Corrected Code
+                        </button>
+                        <label for="executionInput">Program Input (Optional)</label>
+                        <label for="executionLanguage">Execution Language</label>
+
+                        <select id="executionLanguage">
+                            <option value="C#">C#</option>
+                            <option value="Python" selected>Python</option>
+                            <option value="Java">Java</option>
+                        </select>
+                        <textarea id="executionInput"
+                                  rows="4"
+                                  placeholder="Enter input for your program here..."></textarea>
+
+                        <div id="executionResult" style="display: none;">
+                            <h3>Execution Result</h3>
+
+                            <p id="executionStatus"></p>
+
+                            <h4>Program Output</h4>
+                            <pre id="executionOutput"></pre>
+
+                            <h4>Errors</h4>
+                            <pre id="executionError"></pre>
+
+                            <p id="executionDetails"></p>
+                        </div>
+                    </div>
+                </div>
+
+            </form>
+
+            <p id="submissionStatus"></p>
+
+        </section>
+
+        <!-- CODING PRACTICE MODULE -->
+        <section class="panel" id="practice-section">
+
+            <h2>Coding Practice</h2>
+            <p>Improve your programming skills through practice.</p>
+
+            <label for="practiceLanguage">Select Programming Language</label>
+            <select id="practiceLanguage">
+                <option value="C#">C#</option>
+                <option value="Python">Python</option>
+                <option value="Java">Java</option>
+            </select>
+
+            <label for="practiceDifficulty">Select Difficulty</label>
+            <select id="practiceDifficulty">
+                <option value="Beginner">Beginner</option>
+                <option value="Intermediate">Intermediate</option>
+                <option value="Advanced">Advanced</option>
+            </select>
+
+            <button type="button" id="loadQuestionButton">
+                Load Practice Question
+            </button>
+
+            <div id="practiceQuestion" style="margin-top: 20px;">
+                <p>Select your language and difficulty to begin.</p>
+            </div>
+
+            <label for="practiceCode">Write Your Solution</label>
+            <textarea id="practiceCode"
+                      rows="10"
+                      placeholder="Write your solution here...">
+    </textarea>
+
+            <button type="button" id="runPracticeButton">
+                Check My Solution
+            </button>
+
+            <div id="practiceResult"></div>
+
+        </section>
+
+        <!-- PRACTICE HISTORY -->
+        <section class="panel" id="practiceHistory">
+
+            <h2>My Practice History</h2>
+            <p>Track your coding practice and AI review performance.</p>
+
+            <div class="stats-container">
+                <div class="stat-card">
+                    <h3>Total Practice Attempts</h3>
+                    <p id="practiceAttempts">0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Practice Average Score</h3>
+                    <p id="practiceAverage">0</p>
+                </div>
+            </div>
+
+            <div id="practiceHistoryList">
+                <p>No practice history available yet.</p>
+            </div>
+
+        </section>
+
+        <!-- PERFORMANCE ANALYTICS CHARTS -->
+        <section class="panel" id="performanceCharts">
+
+            <div class="performance-summary">
+
+                <div class="performance-card">
+                    <h3>Highest Score</h3>
+                    <p id="chartHighestScore">0/100</p>
+                </div>
+
+                <div class="performance-card">
+                    <h3>Lowest Score</h3>
+                    <p id="chartLowestScore">0/100</p>
+                </div>
+
+                <div class="performance-card">
+                    <h3>Total Reviews</h3>
+                    <p id="chartTotalReviews">0</p>
+                </div>
+
+            </div>
+
+            <h2>My Performance Analytics</h2>
+            <p>Visualize your coding progress and AI review scores.</p>
+
+            <div class="chart-container">
+                <h3>Recent Review Scores</h3>
+                <canvas id="scoreChart"></canvas>
+            </div>
+
+            <div class="chart-container">
+                <h3>Topic-wise Performance</h3>
+                <canvas id="topicChart"></canvas>
+            </div>
+
+        </section>
+
+
+    </main>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" type="button" title="Back to Top">
+        ↑
+    </button>
+    <footer>
+        CodeMentorAI | AI-Powered Coding Learning Platform
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,30 @@
+2026-12-01 22:13:37.884 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:13:37.940 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:13:37.942 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-01 22:13:37.946 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-01 22:13:37.949 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:13:37.949 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-01 22:13:37.985 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost/swagger/index.html - null null
+2026-12-01 22:13:37.999 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost/swagger/index.html - 404 null null 13.7439ms
+2026-12-01 22:13:38.001 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost/swagger/index.html, Response status code: 404
+2026-12-01 22:13:38.009 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-01 22:13:38.009 +05:30 [INF] Hosting environment: Testing
+2026-12-01 22:13:38.009 +05:30 [INF] Content root path: C:\Users\gstng\Downloads\C#\WebApplication1\WebApplication1
+2026-12-01 22:13:38.061 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost/api/Auth/login - application/json; charset=utf-8 61
+2026-12-01 22:13:38.063 +05:30 [WRN] Failed to determine the https port for redirect.
+2026-12-01 22:13:38.071 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.AuthController.Login (CodeMentorAI)'
+2026-12-01 22:13:38.211 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.AuthController.Login (CodeMentorAI)'
+2026-12-01 22:13:38.211 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost/api/Auth/login - application/json; charset=utf-8 57
+2026-12-01 22:13:38.211 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost/api/Auth/login - 200 null application/json; charset=utf-8 149.8794ms
+2026-12-01 22:13:38.226 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost/api/Analytics - null null
+2026-12-01 22:13:38.249 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost/api/Submissions - application/json; charset=utf-8 44
+2026-12-01 22:13:38.260 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.SubmissionsController.SubmitCode (CodeMentorAI)'
+2026-12-01 22:13:38.279 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.SubmissionsController.SubmitCode (CodeMentorAI)'
+2026-12-01 22:13:38.279 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost/api/Submissions - 400 null application/problem+json; charset=utf-8 30.2697ms
+2026-12-01 22:13:38.311 +05:30 [INF] Route matched with {action = "GetMySubmissions", controller = "Submissions"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMySubmissions() on controller CodeMentorAI.Controllers.SubmissionsController (CodeMentorAI).
+2026-12-01 22:13:38.317 +05:30 [INF] Executed action CodeMentorAI.Controllers.SubmissionsController.GetMySubmissions (CodeMentorAI) in 5.4704ms
+2026-12-01 22:13:38.324 +05:30 [INF] Application is shutting down...
+2026-12-01 22:13:38.393 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost/api/Auth/login - 200 null application/json; charset=utf-8 181.3765ms
+2026-12-01 22:13:38.394 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost/api/Analytics - 200 null application/json; charset=utf-8 168.1221ms
+2026-12-01 22:13:38.403 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost/api/CodeReview/1 - null null
+2026-12-01 22:13:38.466 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost/api/CodeReview/1 - 404 null application/json; charset=utf-8 63.2614ms

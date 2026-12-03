@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CodeMentorAI.Tests/CodeMentorAI.Tests.csproj" Id="8f957b0f-a426-46ba-b415-7d1c654ed606" />
+  <Project Path="WebApplication1/CodeMentorAI.csproj" />
+</Solution>

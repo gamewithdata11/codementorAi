@@ -1,0 +1,259 @@
+2026-12-01 22:11:03.558 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:11:03.559 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-01 22:11:03.602 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:11:03.626 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:11:03.627 +05:30 [INF] Saved 1 entities to in-memory store.
+2026-12-01 22:11:03.629 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-01 22:11:03.636 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:11:03.639 +05:30 [INF] Saved 2 entities to in-memory store.
+2026-12-01 22:11:03.642 +05:30 [INF] Saved 3 entities to in-memory store.
+2026-12-01 22:11:03.651 +05:30 [INF] Saved 1 entities to in-memory store.
+2026-12-01 22:11:03.652 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost/api/EmailVerification/resend - application/json; charset=utf-8 28
+2026-12-01 22:11:03.654 +05:30 [WRN] Failed to determine the https port for redirect.
+2026-12-01 22:11:03.709 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.EmailVerificationController.Resend (CodeMentorAI)'
+2026-12-01 22:11:03.712 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-01 22:11:03.717 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[<>f__AnonymousType19`5[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], CodeMentorAI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-12-01 22:11:03.744 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:11:03.744 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:11:03.753 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:11:03.753 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:11:03.763 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-01 22:11:03.769 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-01 22:11:03.769 +05:30 [INF] Hosting environment: Testing
+2026-12-01 22:11:03.769 +05:30 [INF] Content root path: C:\Users\gstng\Downloads\C#\WebApplication1\WebApplication1
+2026-12-01 22:11:03.771 +05:30 [INF] Saved 1 entities to in-memory store.
+2026-12-01 22:11:03.771 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost/api/EmailVerification/verify?email=test@example.com&token=Gz7eXnmnsoiKrhakTeXGnjjRoN5s_TrC7gUrDqZSRug - null null
+2026-12-01 22:11:03.773 +05:30 [WRN] Failed to determine the https port for redirect.
+2026-12-01 22:11:03.774 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-01 22:11:03.779 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.EmailVerificationController.Verify (CodeMentorAI)'
+2026-12-01 22:11:03.781 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType7`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType8`3[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], CodeMentorAI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-12-01 22:11:03.782 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-01 22:11:03.782 +05:30 [INF] Hosting environment: Testing
+2026-12-01 22:11:03.782 +05:30 [INF] Content root path: C:\Users\gstng\Downloads\C#\WebApplication1\WebApplication1
+2026-12-01 22:11:03.783 +05:30 [INF] HTTP POST /api/Auth/login responded 200 in 142.8399 ms
+2026-12-01 22:11:03.790 +05:30 [INF] Route matched with {action = "Verify", controller = "EmailVerification"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Verify(System.String, System.String) on controller CodeMentorAI.Controllers.EmailVerificationController (CodeMentorAI).
+2026-12-01 22:11:03.792 +05:30 [INF] Executing BadRequestObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-01 22:11:03.793 +05:30 [INF] Executed action CodeMentorAI.Controllers.EmailVerificationController.Verify (CodeMentorAI) in 2.991ms
+2026-12-01 22:11:03.793 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.EmailVerificationController.Verify (CodeMentorAI)'
+2026-12-01 22:11:03.794 +05:30 [INF] HTTP GET /api/EmailVerification/verify responded 400 in 20.7524 ms
+2026-12-01 22:11:03.794 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost/api/EmailVerification/verify?email=test@example.com&token=Gz7eXnmnsoiKrhakTeXGnjjRoN5s_TrC7gUrDqZSRug - 400 null application/json; charset=utf-8 22.9267ms
+2026-12-01 22:11:03.795 +05:30 [INF] Application is shutting down...
+2026-12-01 22:11:03.832 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:11:03.843 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:11:03.862 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-01 22:11:03.871 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-01 22:11:03.871 +05:30 [INF] Hosting environment: Testing
+2026-12-01 22:11:03.871 +05:30 [INF] Content root path: C:\Users\gstng\Downloads\C#\WebApplication1\WebApplication1
+2026-12-01 22:11:03.933 +05:30 [INF] Saved 2 entities to in-memory store.
+2026-12-01 22:11:03.935 +05:30 [INF] Saved 3 entities to in-memory store.
+2026-12-01 22:11:03.936 +05:30 [INF] Saved 1 entities to in-memory store.
+2026-12-01 22:11:03.937 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost/api/Auth/login - application/json; charset=utf-8 61
+2026-12-01 22:11:03.938 +05:30 [WRN] Failed to determine the https port for redirect.
+2026-12-01 22:11:03.941 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.AuthController.Login (CodeMentorAI)'
+2026-12-01 22:11:03.947 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(CodeMentorAI.DTOs.LoginRequest) on controller CodeMentorAI.Controllers.AuthController (CodeMentorAI).
+2026-12-01 22:11:03.972 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[<>f__AnonymousType19`5[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], CodeMentorAI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-12-01 22:11:03.974 +05:30 [INF] HTTP GET /api/Submissions responded 200 in 36.6590 ms
+2026-12-01 22:13:35.335 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:13:35.335 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:13:35.335 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:13:35.335 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:13:35.335 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:13:35.335 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:13:35.335 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:13:35.335 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:13:35.335 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:13:35.335 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:13:35.383 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:13:35.383 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:13:35.383 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:13:35.383 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:13:35.383 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:13:35.383 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:13:35.383 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:13:35.383 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:13:35.383 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:13:35.383 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:13:35.563 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-01 22:13:35.563 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-01 22:13:35.563 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-01 22:13:35.563 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-01 22:13:35.563 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-01 22:13:35.563 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-01 22:13:35.563 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-01 22:13:35.563 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-01 22:13:35.563 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-01 22:13:35.563 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-01 22:13:35.632 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-01 22:13:35.633 +05:30 [INF] Hosting environment: Testing
+2026-12-01 22:13:35.633 +05:30 [INF] Content root path: C:\Users\gstng\Downloads\C#\WebApplication1\WebApplication1
+2026-12-01 22:13:35.637 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-01 22:13:35.637 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-01 22:13:35.638 +05:30 [INF] Hosting environment: Testing
+2026-12-01 22:13:35.637 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-01 22:13:35.638 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-01 22:13:35.638 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-01 22:13:35.638 +05:30 [INF] Hosting environment: Testing
+2026-12-01 22:13:35.638 +05:30 [INF] Hosting environment: Testing
+2026-12-01 22:13:35.638 +05:30 [INF] Hosting environment: Testing
+2026-12-01 22:13:35.638 +05:30 [INF] Content root path: C:\Users\gstng\Downloads\C#\WebApplication1\WebApplication1
+2026-12-01 22:13:35.638 +05:30 [INF] Content root path: C:\Users\gstng\Downloads\C#\WebApplication1\WebApplication1
+2026-12-01 22:13:35.638 +05:30 [INF] Content root path: C:\Users\gstng\Downloads\C#\WebApplication1\WebApplication1
+2026-12-01 22:13:35.638 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-01 22:13:35.638 +05:30 [INF] Hosting environment: Testing
+2026-12-01 22:13:35.638 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-01 22:13:35.638 +05:30 [INF] Content root path: C:\Users\gstng\Downloads\C#\WebApplication1\WebApplication1
+2026-12-01 22:13:35.638 +05:30 [INF] Hosting environment: Testing
+2026-12-01 22:13:35.638 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-01 22:13:35.638 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-01 22:13:35.638 +05:30 [INF] Content root path: C:\Users\gstng\Downloads\C#\WebApplication1\WebApplication1
+2026-12-01 22:13:35.638 +05:30 [INF] Hosting environment: Testing
+2026-12-01 22:13:35.638 +05:30 [INF] Hosting environment: Testing
+2026-12-01 22:13:35.638 +05:30 [INF] Content root path: C:\Users\gstng\Downloads\C#\WebApplication1\WebApplication1
+2026-12-01 22:13:35.638 +05:30 [INF] Content root path: C:\Users\gstng\Downloads\C#\WebApplication1\WebApplication1
+2026-12-01 22:13:35.638 +05:30 [INF] Hosting environment: Testing
+2026-12-01 22:13:35.638 +05:30 [INF] Content root path: C:\Users\gstng\Downloads\C#\WebApplication1\WebApplication1
+2026-12-01 22:13:35.638 +05:30 [INF] Content root path: C:\Users\gstng\Downloads\C#\WebApplication1\WebApplication1
+2026-12-01 22:13:36.041 +05:30 [INF] Application is shutting down...
+2026-12-01 22:13:36.041 +05:30 [INF] Application is shutting down...
+2026-12-01 22:13:36.218 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost/api/Dashboard/change-password - application/json; charset=utf-8 103
+2026-12-01 22:13:36.218 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost/api/Auth/register - application/json; charset=utf-8 63
+2026-12-01 22:13:36.218 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost/api/PasswordReset/reset-password - application/json; charset=utf-8 88
+2026-12-01 22:13:36.218 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost/api/PasswordReset/forgot-password - application/json; charset=utf-8 32
+2026-12-01 22:13:36.268 +05:30 [WRN] Failed to determine the https port for redirect.
+2026-12-01 22:13:36.268 +05:30 [WRN] Failed to determine the https port for redirect.
+2026-12-01 22:13:36.268 +05:30 [WRN] Failed to determine the https port for redirect.
+2026-12-01 22:13:36.268 +05:30 [WRN] Failed to determine the https port for redirect.
+2026-12-01 22:13:36.375 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.PasswordResetController.ForgotPassword (CodeMentorAI)'
+2026-12-01 22:13:36.375 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.PasswordResetController.ResetPassword (CodeMentorAI)'
+2026-12-01 22:13:36.375 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.AuthController.Register (CodeMentorAI)'
+2026-12-01 22:13:36.398 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost/api/Dashboard/change-password - 401 null null 183.1296ms
+2026-12-01 22:13:36.412 +05:30 [INF] Application is shutting down...
+2026-12-01 22:13:36.413 +05:30 [INF] Route matched with {action = "ResetPassword", controller = "PasswordReset"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ResetPassword(CodeMentorAI.DTOs.ResetPasswordRequest) on controller CodeMentorAI.Controllers.PasswordResetController (CodeMentorAI).
+2026-12-01 22:13:36.413 +05:30 [INF] Route matched with {action = "ForgotPassword", controller = "PasswordReset"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ForgotPassword(CodeMentorAI.DTOs.ForgotPasswordRequest) on controller CodeMentorAI.Controllers.PasswordResetController (CodeMentorAI).
+2026-12-01 22:13:36.413 +05:30 [INF] Route matched with {action = "Register", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(CodeMentorAI.DTOs.RegisterRequest) on controller CodeMentorAI.Controllers.AuthController (CodeMentorAI).
+2026-12-01 22:13:36.574 +05:30 [INF] Executed action CodeMentorAI.Controllers.PasswordResetController.ResetPassword (CodeMentorAI) in 155.1808ms
+2026-12-01 22:13:36.574 +05:30 [INF] Executed action CodeMentorAI.Controllers.AuthController.Register (CodeMentorAI) in 155.1543ms
+2026-12-01 22:13:36.574 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.PasswordResetController.ResetPassword (CodeMentorAI)'
+2026-12-01 22:13:36.574 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.AuthController.Register (CodeMentorAI)'
+2026-12-01 22:13:36.577 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost/api/Auth/register - 400 null application/problem+json; charset=utf-8 363.0137ms
+2026-12-01 22:13:36.577 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost/api/PasswordReset/reset-password - 400 null application/problem+json; charset=utf-8 363.0114ms
+2026-12-01 22:13:36.583 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost/api/PasswordReset/reset-password - application/json; charset=utf-8 88
+2026-12-01 22:13:36.583 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost/api/Auth/register - application/json; charset=utf-8 72
+2026-12-01 22:13:36.587 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.PasswordResetController.ResetPassword (CodeMentorAI)'
+2026-12-01 22:13:36.587 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.AuthController.Register (CodeMentorAI)'
+2026-12-01 22:13:36.588 +05:30 [INF] Route matched with {action = "ResetPassword", controller = "PasswordReset"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ResetPassword(CodeMentorAI.DTOs.ResetPasswordRequest) on controller CodeMentorAI.Controllers.PasswordResetController (CodeMentorAI).
+2026-12-01 22:13:36.588 +05:30 [INF] Route matched with {action = "Register", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(CodeMentorAI.DTOs.RegisterRequest) on controller CodeMentorAI.Controllers.AuthController (CodeMentorAI).
+2026-12-01 22:13:36.591 +05:30 [INF] Executed action CodeMentorAI.Controllers.PasswordResetController.ResetPassword (CodeMentorAI) in 2.7707ms
+2026-12-01 22:13:36.591 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.PasswordResetController.ResetPassword (CodeMentorAI)'
+2026-12-01 22:13:36.591 +05:30 [INF] Executed action CodeMentorAI.Controllers.AuthController.Register (CodeMentorAI) in 3.1924ms
+2026-12-01 22:13:36.591 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost/api/PasswordReset/reset-password - 400 null application/problem+json; charset=utf-8 9.1589ms
+2026-12-01 22:13:36.591 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.AuthController.Register (CodeMentorAI)'
+2026-12-01 22:13:36.592 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost/api/Auth/register - 400 null application/problem+json; charset=utf-8 9.4558ms
+2026-12-01 22:13:36.592 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost/api/PasswordReset/reset-password - application/json; charset=utf-8 88
+2026-12-01 22:13:36.594 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost/api/Auth/register - application/json; charset=utf-8 68
+2026-12-01 22:13:36.598 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.PasswordResetController.ResetPassword (CodeMentorAI)'
+2026-12-01 22:13:36.598 +05:30 [INF] Route matched with {action = "ResetPassword", controller = "PasswordReset"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ResetPassword(CodeMentorAI.DTOs.ResetPasswordRequest) on controller CodeMentorAI.Controllers.PasswordResetController (CodeMentorAI).
+2026-12-01 22:13:36.600 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.AuthController.Register (CodeMentorAI)'
+2026-12-01 22:13:36.600 +05:30 [INF] Route matched with {action = "Register", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(CodeMentorAI.DTOs.RegisterRequest) on controller CodeMentorAI.Controllers.AuthController (CodeMentorAI).
+2026-12-01 22:13:36.608 +05:30 [INF] Executed action CodeMentorAI.Controllers.PasswordResetController.ResetPassword (CodeMentorAI) in 9.7815ms
+2026-12-01 22:13:36.609 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.PasswordResetController.ResetPassword (CodeMentorAI)'
+2026-12-01 22:13:36.609 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost/api/PasswordReset/reset-password - 400 null application/problem+json; charset=utf-8 16.7168ms
+2026-12-01 22:13:36.609 +05:30 [INF] Executed action CodeMentorAI.Controllers.AuthController.Register (CodeMentorAI) in 8.9224ms
+2026-12-01 22:13:36.609 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.AuthController.Register (CodeMentorAI)'
+2026-12-01 22:13:36.609 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost/api/PasswordReset/reset-password - application/json; charset=utf-8 88
+2026-12-01 22:13:36.609 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost/api/Auth/register - 400 null application/problem+json; charset=utf-8 15.1641ms
+2026-12-01 22:13:36.610 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.PasswordResetController.ResetPassword (CodeMentorAI)'
+2026-12-01 22:13:36.610 +05:30 [INF] Route matched with {action = "ResetPassword", controller = "PasswordReset"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ResetPassword(CodeMentorAI.DTOs.ResetPasswordRequest) on controller CodeMentorAI.Controllers.PasswordResetController (CodeMentorAI).
+2026-12-01 22:13:36.612 +05:30 [INF] Executed action CodeMentorAI.Controllers.PasswordResetController.ResetPassword (CodeMentorAI) in 1.3702ms
+2026-12-01 22:13:36.612 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.PasswordResetController.ResetPassword (CodeMentorAI)'
+2026-12-01 22:13:36.612 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost/api/Auth/register - application/json; charset=utf-8 68
+2026-12-01 22:13:36.613 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost/api/PasswordReset/reset-password - 400 null application/problem+json; charset=utf-8 3.0544ms
+2026-12-01 22:13:36.613 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.AuthController.Register (CodeMentorAI)'
+2026-12-01 22:13:36.613 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost/api/PasswordReset/reset-password - application/json; charset=utf-8 88
+2026-12-01 22:13:36.613 +05:30 [INF] Route matched with {action = "Register", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(CodeMentorAI.DTOs.RegisterRequest) on controller CodeMentorAI.Controllers.AuthController (CodeMentorAI).
+2026-12-01 22:13:36.614 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.PasswordResetController.ResetPassword (CodeMentorAI)'
+2026-12-01 22:13:36.614 +05:30 [INF] Route matched with {action = "ResetPassword", controller = "PasswordReset"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ResetPassword(CodeMentorAI.DTOs.ResetPasswordRequest) on controller CodeMentorAI.Controllers.PasswordResetController (CodeMentorAI).
+2026-12-01 22:13:36.615 +05:30 [INF] Executed action CodeMentorAI.Controllers.AuthController.Register (CodeMentorAI) in 1.8789ms
+2026-12-01 22:13:36.615 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.AuthController.Register (CodeMentorAI)'
+2026-12-01 22:13:36.615 +05:30 [INF] Executed action CodeMentorAI.Controllers.PasswordResetController.ResetPassword (CodeMentorAI) in 1.3548ms
+2026-12-01 22:13:36.616 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.PasswordResetController.ResetPassword (CodeMentorAI)'
+2026-12-01 22:13:36.616 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost/api/Auth/register - 400 null application/problem+json; charset=utf-8 3.5604ms
+2026-12-01 22:13:36.616 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost/api/PasswordReset/reset-password - 400 null application/problem+json; charset=utf-8 2.9599ms
+2026-12-01 22:13:36.616 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost/api/PasswordReset/reset-password - application/json; charset=utf-8 88
+2026-12-01 22:13:36.618 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost/api/Auth/register - application/json; charset=utf-8 59
+2026-12-01 22:13:36.619 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost/api/PasswordReset/reset-password - 429 null null 1.9734ms
+2026-12-01 22:13:36.619 +05:30 [INF] Application is shutting down...
+2026-12-01 22:13:36.619 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.AuthController.Register (CodeMentorAI)'
+2026-12-01 22:13:36.620 +05:30 [INF] Route matched with {action = "Register", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(CodeMentorAI.DTOs.RegisterRequest) on controller CodeMentorAI.Controllers.AuthController (CodeMentorAI).
+2026-12-01 22:13:36.624 +05:30 [INF] Executed action CodeMentorAI.Controllers.AuthController.Register (CodeMentorAI) in 3.0706ms
+2026-12-01 22:13:36.624 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.AuthController.Register (CodeMentorAI)'
+2026-12-01 22:13:36.625 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost/api/Auth/register - 400 null application/problem+json; charset=utf-8 6.4685ms
+2026-12-01 22:13:36.628 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost/api/Auth/register - application/json; charset=utf-8 69
+2026-12-01 22:13:36.630 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.AuthController.Register (CodeMentorAI)'
+2026-12-01 22:13:36.630 +05:30 [INF] Route matched with {action = "Register", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(CodeMentorAI.DTOs.RegisterRequest) on controller CodeMentorAI.Controllers.AuthController (CodeMentorAI).
+2026-12-01 22:13:36.633 +05:30 [INF] Executed action CodeMentorAI.Controllers.AuthController.Register (CodeMentorAI) in 2.788ms
+2026-12-01 22:13:36.634 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.AuthController.Register (CodeMentorAI)'
+2026-12-01 22:13:36.634 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost/api/Auth/register - 400 null application/problem+json; charset=utf-8 5.6188ms
+2026-12-01 22:13:36.637 +05:30 [INF] Application is shutting down...
+2026-12-01 22:13:37.072 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost/api/EmailVerification/verify?email=expired_e71c5f4d-feae-4395-85be-aab413b94cf0%40test.com&token=expired-token - null null
+2026-12-01 22:13:37.072 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost/api/Auth/login - application/json; charset=utf-8 57
+2026-12-01 22:13:37.075 +05:30 [WRN] Failed to determine the https port for redirect.
+2026-12-01 22:13:37.075 +05:30 [WRN] Failed to determine the https port for redirect.
+2026-12-01 22:13:37.099 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.EmailVerificationController.Verify (CodeMentorAI)'
+2026-12-01 22:13:37.100 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.AuthController.Login (CodeMentorAI)'
+2026-12-01 22:13:37.115 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(CodeMentorAI.DTOs.LoginRequest) on controller CodeMentorAI.Controllers.AuthController (CodeMentorAI).
+2026-12-01 22:13:37.118 +05:30 [INF] Route matched with {action = "Verify", controller = "EmailVerification"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Verify(System.String, System.String) on controller CodeMentorAI.Controllers.EmailVerificationController (CodeMentorAI).
+2026-12-01 22:13:37.121 +05:30 [INF] Executed action CodeMentorAI.Controllers.PasswordResetController.ForgotPassword (CodeMentorAI) in 706.7814ms
+2026-12-01 22:13:37.122 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.PasswordResetController.ForgotPassword (CodeMentorAI)'
+2026-12-01 22:13:37.122 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost/api/PasswordReset/forgot-password - 200 null application/json; charset=utf-8 907.8923ms
+2026-12-01 22:13:37.126 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost/api/PasswordReset/forgot-password - application/json; charset=utf-8 32
+2026-12-01 22:13:37.140 +05:30 [INF] Executed action CodeMentorAI.Controllers.EmailVerificationController.Verify (CodeMentorAI) in 21.6423ms
+2026-12-01 22:13:37.140 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.EmailVerificationController.Verify (CodeMentorAI)'
+2026-12-01 22:13:37.140 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost/api/EmailVerification/verify?email=expired_e71c5f4d-feae-4395-85be-aab413b94cf0%40test.com&token=expired-token - 400 null application/json; charset=utf-8 67.9831ms
+2026-12-01 22:13:37.142 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.PasswordResetController.ForgotPassword (CodeMentorAI)'
+2026-12-01 22:13:37.142 +05:30 [INF] Route matched with {action = "ForgotPassword", controller = "PasswordReset"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ForgotPassword(CodeMentorAI.DTOs.ForgotPasswordRequest) on controller CodeMentorAI.Controllers.PasswordResetController (CodeMentorAI).
+2026-12-01 22:13:37.145 +05:30 [INF] Executed action CodeMentorAI.Controllers.PasswordResetController.ForgotPassword (CodeMentorAI) in 2.2887ms
+2026-12-01 22:13:37.177 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.PasswordResetController.ForgotPassword (CodeMentorAI)'
+2026-12-01 22:13:37.178 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost/api/PasswordReset/forgot-password - 200 null application/json; charset=utf-8 51.291ms
+2026-12-01 22:13:37.178 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost/api/PasswordReset/forgot-password - application/json; charset=utf-8 32
+2026-12-01 22:13:37.186 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.PasswordResetController.ForgotPassword (CodeMentorAI)'
+2026-12-01 22:13:37.186 +05:30 [INF] Route matched with {action = "ForgotPassword", controller = "PasswordReset"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ForgotPassword(CodeMentorAI.DTOs.ForgotPasswordRequest) on controller CodeMentorAI.Controllers.PasswordResetController (CodeMentorAI).
+2026-12-01 22:13:37.187 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost/api/PracticeHistory - null null
+2026-12-01 22:13:37.197 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost/api/Auth/login - application/json; charset=utf-8 88
+2026-12-01 22:13:37.202 +05:30 [WRN] Failed to determine the https port for redirect.
+2026-12-01 22:13:37.205 +05:30 [WRN] Failed to determine the https port for redirect.
+2026-12-01 22:13:37.208 +05:30 [INF] Application is shutting down...
+2026-12-01 22:13:37.225 +05:30 [INF] Executed action CodeMentorAI.Controllers.PasswordResetController.ForgotPassword (CodeMentorAI) in 38.0881ms
+2026-12-01 22:13:37.226 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.PasswordResetController.ForgotPassword (CodeMentorAI)'
+2026-12-01 22:13:37.226 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost/api/PasswordReset/forgot-password - 200 null application/json; charset=utf-8 48.1927ms
+2026-12-01 22:13:37.228 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost/api/PasswordReset/forgot-password - application/json; charset=utf-8 32
+2026-12-01 22:13:37.230 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost/api/PasswordReset/forgot-password - 429 null null 1.9777ms
+2026-12-01 22:13:37.231 +05:30 [INF] Application is shutting down...
+2026-12-01 22:13:37.239 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.AuthController.Login (CodeMentorAI)'
+2026-12-01 22:13:37.255 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(CodeMentorAI.DTOs.LoginRequest) on controller CodeMentorAI.Controllers.AuthController (CodeMentorAI).
+2026-12-01 22:13:37.308 +05:30 [INF] Executed action CodeMentorAI.Controllers.AuthController.Login (CodeMentorAI) in 193.3622ms
+2026-12-01 22:13:37.309 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.AuthController.Login (CodeMentorAI)'
+2026-12-01 22:13:37.328 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost/api/Auth/login - 200 null application/json; charset=utf-8 255.8019ms
+2026-12-01 22:13:37.332 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.PracticeHistoryController.GetPracticeHistory (CodeMentorAI)'
+2026-12-01 22:13:37.360 +05:30 [INF] Route matched with {action = "GetPracticeHistory", controller = "PracticeHistory"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPracticeHistory() on controller CodeMentorAI.Controllers.PracticeHistoryController (CodeMentorAI).
+2026-12-01 22:13:37.423 +05:30 [INF] Executed action CodeMentorAI.Controllers.AuthController.Login (CodeMentorAI) in 168.2083ms
+2026-12-01 22:13:37.424 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.AuthController.Login (CodeMentorAI)'
+2026-12-01 22:13:37.424 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost/api/Auth/login - 200 null application/json; charset=utf-8 227.1547ms
+2026-12-01 22:13:37.425 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost/api/Submissions - application/json; charset=utf-8 87
+2026-12-01 22:13:37.426 +05:30 [INF] Executed action CodeMentorAI.Controllers.PracticeHistoryController.GetPracticeHistory (CodeMentorAI) in 65.8772ms
+2026-12-01 22:13:37.426 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.PracticeHistoryController.GetPracticeHistory (CodeMentorAI)'
+2026-12-01 22:13:37.427 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost/api/PracticeHistory - 200 null application/json; charset=utf-8 239.9529ms
+2026-12-01 22:13:37.434 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost/api/StudentSkills - null null
+2026-12-01 22:13:37.437 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.SubmissionsController.SubmitCode (CodeMentorAI)'
+2026-12-01 22:13:37.444 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.StudentSkillsController.GetMySkills (CodeMentorAI)'
+2026-12-01 22:13:37.448 +05:30 [INF] Route matched with {action = "SubmitCode", controller = "Submissions"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SubmitCode(CodeMentorAI.DTOs.SubmissionRequest) on controller CodeMentorAI.Controllers.SubmissionsController (CodeMentorAI).
+2026-12-01 22:13:37.453 +05:30 [INF] Route matched with {action = "GetMySkills", controller = "StudentSkills"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMySkills() on controller CodeMentorAI.Controllers.StudentSkillsController (CodeMentorAI).
+2026-12-01 22:13:37.454 +05:30 [INF] Executed action CodeMentorAI.Controllers.SubmissionsController.SubmitCode (CodeMentorAI) in 6.6643ms
+2026-12-01 22:13:37.455 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.SubmissionsController.SubmitCode (CodeMentorAI)'
+2026-12-01 22:13:37.455 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost/api/Submissions - 200 null application/json; charset=utf-8 30.0425ms
+2026-12-01 22:13:37.456 +05:30 [INF] Application is shutting down...
+2026-12-01 22:13:37.470 +05:30 [INF] Application is shutting down...
+2026-12-01 22:13:37.504 +05:30 [INF] Executed action CodeMentorAI.Controllers.StudentSkillsController.GetMySkills (CodeMentorAI) in 50.7473ms
+2026-12-01 22:13:37.504 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.StudentSkillsController.GetMySkills (CodeMentorAI)'
+2026-12-01 22:13:37.505 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost/api/StudentSkills - 200 null application/json; charset=utf-8 70.639ms
+2026-12-01 22:13:37.517 +05:30 [INF] Application is shutting down...

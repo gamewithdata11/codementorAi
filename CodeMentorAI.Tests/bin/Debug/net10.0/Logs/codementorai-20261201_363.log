@@ -1,0 +1,8 @@
+2026-12-01 22:13:38.139 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:13:38.148 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:13:38.249 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-01 22:13:38.250 +05:30 [INF] Hosting environment: Testing
+2026-12-01 22:13:38.250 +05:30 [INF] Content root path: C:\Users\gstng\Downloads\C#\WebApplication1\WebApplication1
+2026-12-01 22:13:38.313 +05:30 [INF] Route matched with {action = "Verify", controller = "EmailVerification"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Verify(System.String, System.String) on controller CodeMentorAI.Controllers.EmailVerificationController (CodeMentorAI).
+2026-12-01 22:13:38.323 +05:30 [INF] Executed action CodeMentorAI.Controllers.EmailVerificationController.Verify (CodeMentorAI) in 9.7338ms
+2026-12-01 22:13:38.401 +05:30 [INF] Application is shutting down...

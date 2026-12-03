@@ -1,0 +1,8 @@
+2026-12-01 22:13:38.836 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:13:38.855 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:13:38.897 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost/api/EmailVerification/verify?email=missing@example.com&token=abc - null null
+2026-12-01 22:13:38.942 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost/api/EmailVerification/verify?email=missing@example.com&token=abc - 400 null application/json; charset=utf-8 44.7482ms
+2026-12-01 22:13:38.950 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-01 22:13:38.951 +05:30 [INF] Hosting environment: Testing
+2026-12-01 22:13:38.951 +05:30 [INF] Content root path: C:\Users\gstng\Downloads\C#\WebApplication1\WebApplication1
+2026-12-01 22:13:39.117 +05:30 [INF] Application is shutting down...

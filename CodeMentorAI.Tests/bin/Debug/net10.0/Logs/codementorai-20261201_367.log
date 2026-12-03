@@ -1,0 +1,20 @@
+2026-12-01 22:13:38.555 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:13:38.555 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:13:38.566 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:13:38.557 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-01 22:13:38.558 +05:30 [INF] Executing UnauthorizedObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-01 22:13:38.568 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:13:38.569 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-01 22:13:38.607 +05:30 [INF] Executing UnauthorizedObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-01 22:13:38.621 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-01 22:13:38.622 +05:30 [INF] Hosting environment: Testing
+2026-12-01 22:13:38.622 +05:30 [INF] Content root path: C:\Users\gstng\Downloads\C#\WebApplication1\WebApplication1
+2026-12-01 22:13:38.651 +05:30 [INF] Executing UnauthorizedObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-01 22:13:38.654 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-01 22:13:38.654 +05:30 [INF] Hosting environment: Testing
+2026-12-01 22:13:38.654 +05:30 [INF] Content root path: C:\Users\gstng\Downloads\C#\WebApplication1\WebApplication1
+2026-12-01 22:13:38.654 +05:30 [INF] Executing UnauthorizedObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-01 22:13:38.658 +05:30 [INF] Executing UnauthorizedObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-01 22:13:38.773 +05:30 [INF] Application is shutting down...
+2026-12-01 22:13:38.773 +05:30 [INF] Application is shutting down...

@@ -1,0 +1,10 @@
+2026-12-01 22:13:39.002 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:13:39.035 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:13:39.103 +05:30 [INF] Route matched with {action = "Resend", controller = "EmailVerification"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Resend(CodeMentorAI.Controllers.ResendVerificationRequest) on controller CodeMentorAI.Controllers.EmailVerificationController (CodeMentorAI).
+2026-12-01 22:13:39.112 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-01 22:13:39.113 +05:30 [INF] Hosting environment: Testing
+2026-12-01 22:13:39.113 +05:30 [INF] Content root path: C:\Users\gstng\Downloads\C#\WebApplication1\WebApplication1
+2026-12-01 22:13:39.154 +05:30 [INF] Executed action CodeMentorAI.Controllers.EmailVerificationController.Resend (CodeMentorAI) in 50.606ms
+2026-12-01 22:13:39.190 +05:30 [INF] Application is shutting down...
+2026-12-01 22:13:39.222 +05:30 [INF] Route matched with {action = "ChangePassword", controller = "Dashboard"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ChangePassword(CodeMentorAI.DTOs.ChangePasswordRequest) on controller CodeMentorAI.Controllers.DashboardController (CodeMentorAI).
+2026-12-01 22:13:39.232 +05:30 [INF] Executed action CodeMentorAI.Controllers.DashboardController.ChangePassword (CodeMentorAI) in 9.4676ms

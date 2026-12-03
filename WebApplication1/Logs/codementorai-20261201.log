@@ -1,0 +1,283 @@
+2026-12-01 00:27:58.097 +05:30 [INF] Executed DbCommand (33ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-12-01 00:27:58.230 +05:30 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2026-12-01 00:27:58.259 +05:30 [INF] Executed DbCommand (25ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+DECLARE @result int;
+EXEC @result = sp_getapplock @Resource = '__EFMigrationsLock', @LockOwner = 'Session', @LockMode = 'Exclusive';
+SELECT @result
+2026-12-01 00:27:58.331 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+IF OBJECT_ID(N'[__EFMigrationsHistory]') IS NULL
+BEGIN
+    CREATE TABLE [__EFMigrationsHistory] (
+        [MigrationId] nvarchar(150) NOT NULL,
+        [ProductVersion] nvarchar(32) NOT NULL,
+        CONSTRAINT [PK___EFMigrationsHistory] PRIMARY KEY ([MigrationId])
+    );
+END;
+2026-12-01 00:27:58.340 +05:30 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-12-01 00:27:58.341 +05:30 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-12-01 00:27:58.351 +05:30 [INF] Executed DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2026-12-01 00:27:58.360 +05:30 [INF] Applying migration '20261130185740_AddStudentTokenVersion'.
+2026-12-01 00:27:58.379 +05:30 [INF] Executed DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE [Students] ADD [TokenVersion] int NOT NULL DEFAULT 0;
+2026-12-01 00:27:58.383 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO [__EFMigrationsHistory] ([MigrationId], [ProductVersion])
+VALUES (N'20261130185740_AddStudentTokenVersion', N'10.0.12');
+2026-12-01 00:27:58.387 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+DECLARE @result int;
+EXEC @result = sp_releaseapplock @Resource = '__EFMigrationsLock', @LockOwner = 'Session';
+SELECT @result
+2026-12-01 00:35:33.196 +05:30 [INF] CodeMentorAI Serilog test started
+2026-12-01 00:35:33.257 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 00:35:33.578 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-01 00:35:34.001 +05:30 [INF] Now listening on: https://localhost:7185
+2026-12-01 00:35:34.003 +05:30 [INF] Now listening on: http://localhost:5041
+2026-12-01 00:35:34.112 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-01 00:35:34.115 +05:30 [INF] Hosting environment: Development
+2026-12-01 00:35:34.117 +05:30 [INF] Content root path: C:\Users\gstng\Downloads\C#\WebApplication1\WebApplication1
+2026-12-01 00:35:59.057 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-01 00:35:59.057 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/_vs/browserLink - null null
+2026-12-01 00:35:59.111 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/_framework/aspnetcore-browser-refresh.js - 200 14929 application/javascript; charset=utf-8 78.6359ms
+2026-12-01 00:35:59.479 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/_vs/browserLink - 200 null text/javascript; charset=UTF-8 454.7971ms
+2026-12-01 00:35:59.558 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/swagger/v1/swagger.json - null null
+2026-12-01 00:35:59.623 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 65.0375ms
+2026-12-01 00:36:51.350 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7185/api/Auth/login - application/json 63
+2026-12-01 00:36:51.705 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.AuthController.Login (CodeMentorAI)'
+2026-12-01 00:36:51.779 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(CodeMentorAI.DTOs.LoginRequest) on controller CodeMentorAI.Controllers.AuthController (CodeMentorAI).
+2026-12-01 00:36:52.241 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-12-01 00:36:52.327 +05:30 [INF] Executed action CodeMentorAI.Controllers.AuthController.Login (CodeMentorAI) in 535.3943ms
+2026-12-01 00:36:52.331 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.AuthController.Login (CodeMentorAI)'
+2026-12-01 00:36:52.340 +05:30 [INF] HTTP POST /api/Auth/login responded 400 in 953.5944 ms
+2026-12-01 00:36:52.352 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7185/api/Auth/login - 400 null application/problem+json; charset=utf-8 1002.0182ms
+2026-12-01 00:37:12.173 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7185/api/Auth/login - application/json 63
+2026-12-01 00:37:12.184 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.AuthController.Login (CodeMentorAI)'
+2026-12-01 00:37:12.191 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(CodeMentorAI.DTOs.LoginRequest) on controller CodeMentorAI.Controllers.AuthController (CodeMentorAI).
+2026-12-01 00:37:17.376 +05:30 [INF] Executed DbCommand (158ms) [Parameters=[@request_Email='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [s].[StudentId], [s].[CreatedAt], [s].[Email], [s].[EmailVerificationTokenExpiresAt], [s].[EmailVerificationTokenHash], [s].[FullName], [s].[IsEmailVerified], [s].[PasswordHash], [s].[TokenVersion]
+FROM [Students] AS [s]
+WHERE [s].[Email] = @request_Email
+2026-12-01 00:37:17.455 +05:30 [INF] Executing UnauthorizedObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-01 00:37:17.472 +05:30 [INF] Executed action CodeMentorAI.Controllers.AuthController.Login (CodeMentorAI) in 5277.2708ms
+2026-12-01 00:37:17.479 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.AuthController.Login (CodeMentorAI)'
+2026-12-01 00:37:17.489 +05:30 [INF] HTTP POST /api/Auth/login responded 401 in 5311.3493 ms
+2026-12-01 00:37:17.519 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7185/api/Auth/login - 401 null application/json; charset=utf-8 5345.1817ms
+2026-12-01 00:37:43.269 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7185/api/Auth/login - application/json 63
+2026-12-01 00:37:43.311 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.AuthController.Login (CodeMentorAI)'
+2026-12-01 00:37:43.314 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(CodeMentorAI.DTOs.LoginRequest) on controller CodeMentorAI.Controllers.AuthController (CodeMentorAI).
+2026-12-01 00:37:43.369 +05:30 [INF] Executed DbCommand (10ms) [Parameters=[@request_Email='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [s].[StudentId], [s].[CreatedAt], [s].[Email], [s].[EmailVerificationTokenExpiresAt], [s].[EmailVerificationTokenHash], [s].[FullName], [s].[IsEmailVerified], [s].[PasswordHash], [s].[TokenVersion]
+FROM [Students] AS [s]
+WHERE [s].[Email] = @request_Email
+2026-12-01 00:37:43.732 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType7`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType8`3[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], CodeMentorAI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-12-01 00:37:43.741 +05:30 [INF] Executed action CodeMentorAI.Controllers.AuthController.Login (CodeMentorAI) in 423.312ms
+2026-12-01 00:37:43.743 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.AuthController.Login (CodeMentorAI)'
+2026-12-01 00:37:43.744 +05:30 [INF] HTTP POST /api/Auth/login responded 200 in 443.3506 ms
+2026-12-01 00:37:43.747 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7185/api/Auth/login - 200 null application/json; charset=utf-8 477.8455ms
+2026-12-01 00:38:23.730 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7185/api/Dashboard/change-password - application/json 145
+2026-12-01 00:38:24.089 +05:30 [INF] Executed DbCommand (7ms) [Parameters=[@studentId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [s].[StudentId], [s].[CreatedAt], [s].[Email], [s].[EmailVerificationTokenExpiresAt], [s].[EmailVerificationTokenHash], [s].[FullName], [s].[IsEmailVerified], [s].[PasswordHash], [s].[TokenVersion]
+FROM [Students] AS [s]
+WHERE [s].[StudentId] = @studentId
+2026-12-01 00:38:24.123 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.DashboardController.ChangePassword (CodeMentorAI)'
+2026-12-01 00:38:24.149 +05:30 [INF] Route matched with {action = "ChangePassword", controller = "Dashboard"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ChangePassword(CodeMentorAI.DTOs.ChangePasswordRequest) on controller CodeMentorAI.Controllers.DashboardController (CodeMentorAI).
+2026-12-01 00:38:24.169 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-12-01 00:38:24.174 +05:30 [INF] Executed action CodeMentorAI.Controllers.DashboardController.ChangePassword (CodeMentorAI) in 19.5604ms
+2026-12-01 00:38:24.178 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.DashboardController.ChangePassword (CodeMentorAI)'
+2026-12-01 00:38:24.180 +05:30 [INF] HTTP POST /api/Dashboard/change-password responded 400 in 442.0988 ms
+2026-12-01 00:38:24.184 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7185/api/Dashboard/change-password - 400 null application/problem+json; charset=utf-8 453.7611ms
+2026-12-01 00:38:55.702 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/api/Dashboard - null null
+2026-12-01 00:38:55.733 +05:30 [INF] Executed DbCommand (6ms) [Parameters=[@studentId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [s].[StudentId], [s].[CreatedAt], [s].[Email], [s].[EmailVerificationTokenExpiresAt], [s].[EmailVerificationTokenHash], [s].[FullName], [s].[IsEmailVerified], [s].[PasswordHash], [s].[TokenVersion]
+FROM [Students] AS [s]
+WHERE [s].[StudentId] = @studentId
+2026-12-01 00:38:55.739 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.DashboardController.GetDashboard (CodeMentorAI)'
+2026-12-01 00:38:55.757 +05:30 [INF] Route matched with {action = "GetDashboard", controller = "Dashboard"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetDashboard() on controller CodeMentorAI.Controllers.DashboardController (CodeMentorAI).
+2026-12-01 00:38:55.783 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@studentId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [s].[StudentId], [s].[CreatedAt], [s].[Email], [s].[EmailVerificationTokenExpiresAt], [s].[EmailVerificationTokenHash], [s].[FullName], [s].[IsEmailVerified], [s].[PasswordHash], [s].[TokenVersion]
+FROM [Students] AS [s]
+WHERE [s].[StudentId] = @studentId
+2026-12-01 00:38:55.879 +05:30 [INF] Executed DbCommand (6ms) [Parameters=[@studentId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Submissions] AS [s]
+WHERE [s].[StudentId] = @studentId
+2026-12-01 00:38:55.946 +05:30 [INF] Executed DbCommand (11ms) [Parameters=[@studentId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Reviews] AS [r]
+WHERE EXISTS (
+    SELECT 1
+    FROM [Submissions] AS [s]
+    WHERE [s].[SubmissionId] = [r].[SubmissionId] AND [s].[StudentId] = @studentId)
+2026-12-01 00:38:56.012 +05:30 [INF] Executed DbCommand (16ms) [Parameters=[@studentId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT AVG(CAST([r].[Score] AS float))
+FROM [Reviews] AS [r]
+WHERE EXISTS (
+    SELECT 1
+    FROM [Submissions] AS [s]
+    WHERE [s].[SubmissionId] = [r].[SubmissionId] AND [s].[StudentId] = @studentId)
+2026-12-01 00:38:56.035 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[@studentId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [StudentSkills] AS [s]
+WHERE [s].[StudentId] = @studentId
+2026-12-01 00:38:56.082 +05:30 [INF] Executed DbCommand (7ms) [Parameters=[@p='?' (DbType = Int32), @studentId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(@p) [s].[SubmissionId] AS [submissionId], [s].[Topic] AS [topic], [s].[Language] AS [language], [s].[SubmittedAt] AS [submittedAt]
+FROM [Submissions] AS [s]
+WHERE [s].[StudentId] = @studentId
+ORDER BY [s].[SubmittedAt] DESC
+2026-12-01 00:38:56.089 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType11`4[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType12`4[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], CodeMentorAI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[<>f__AnonymousType13`4[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Double, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], CodeMentorAI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[System.Collections.Generic.List`1[[<>f__AnonymousType10`4[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], CodeMentorAI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-01 00:38:56.120 +05:30 [INF] Executed action CodeMentorAI.Controllers.DashboardController.GetDashboard (CodeMentorAI) in 359.709ms
+2026-12-01 00:38:56.122 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.DashboardController.GetDashboard (CodeMentorAI)'
+2026-12-01 00:38:56.125 +05:30 [INF] HTTP GET /api/Dashboard responded 200 in 401.4656 ms
+2026-12-01 00:38:56.128 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/api/Dashboard - 200 null application/json; charset=utf-8 425.6368ms
+2026-12-01 00:47:31.458 +05:30 [INF] Executed DbCommand (20ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-12-01 00:47:31.524 +05:30 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2026-12-01 00:47:31.563 +05:30 [INF] Executed DbCommand (34ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+DECLARE @result int;
+EXEC @result = sp_getapplock @Resource = '__EFMigrationsLock', @LockOwner = 'Session', @LockMode = 'Exclusive';
+SELECT @result
+2026-12-01 00:47:31.703 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+IF OBJECT_ID(N'[__EFMigrationsHistory]') IS NULL
+BEGIN
+    CREATE TABLE [__EFMigrationsHistory] (
+        [MigrationId] nvarchar(150) NOT NULL,
+        [ProductVersion] nvarchar(32) NOT NULL,
+        CONSTRAINT [PK___EFMigrationsHistory] PRIMARY KEY ([MigrationId])
+    );
+END;
+2026-12-01 00:47:31.720 +05:30 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-12-01 00:47:31.723 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-12-01 00:47:31.739 +05:30 [INF] Executed DbCommand (11ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2026-12-01 00:47:31.760 +05:30 [INF] Applying migration '20261130191707_AddPendingEmailVerification'.
+2026-12-01 00:47:31.788 +05:30 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE [Students] ADD [EmailChangeTokenExpiresAt] datetime2 NULL;
+2026-12-01 00:47:31.791 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE [Students] ADD [EmailChangeTokenHash] nvarchar(max) NULL;
+2026-12-01 00:47:31.794 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE [Students] ADD [PendingEmail] nvarchar(max) NULL;
+2026-12-01 00:47:31.797 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO [__EFMigrationsHistory] ([MigrationId], [ProductVersion])
+VALUES (N'20261130191707_AddPendingEmailVerification', N'10.0.12');
+2026-12-01 00:47:31.802 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+DECLARE @result int;
+EXEC @result = sp_releaseapplock @Resource = '__EFMigrationsLock', @LockOwner = 'Session';
+SELECT @result
+2026-12-01 22:19:01.031 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:19:01.073 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:19:01.356 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-01 22:19:01.727 +05:30 [INF] Now listening on: https://localhost:7185
+2026-12-01 22:19:01.729 +05:30 [INF] Now listening on: http://localhost:5041
+2026-12-01 22:19:01.830 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-01 22:19:01.832 +05:30 [INF] Hosting environment: Development
+2026-12-01 22:19:01.834 +05:30 [INF] Content root path: C:\Users\gstng\Downloads\C#\WebApplication1\WebApplication1
+2026-12-01 22:19:49.161 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/ - null null
+2026-12-01 22:19:50.214 +05:30 [INF] The file /index.html was not modified
+2026-12-01 22:19:50.228 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/index.html - 304 null text/html 1090.4467ms
+2026-12-01 22:19:50.333 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/login.html - null null
+2026-12-01 22:19:50.333 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-01 22:19:50.333 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/style.css - null null
+2026-12-01 22:19:50.333 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/script.js - null null
+2026-12-01 22:19:50.352 +05:30 [INF] The file /login.html was not modified
+2026-12-01 22:19:50.360 +05:30 [INF] The file /style.css was not modified
+2026-12-01 22:19:50.365 +05:30 [INF] The file /script.js was not modified
+2026-12-01 22:19:50.367 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/login.html - 304 null text/html 34.0433ms
+2026-12-01 22:19:50.370 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/style.css - 304 null text/css 37.5189ms
+2026-12-01 22:19:50.374 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/_framework/aspnetcore-browser-refresh.js - 200 14929 application/javascript; charset=utf-8 40.7947ms
+2026-12-01 22:19:50.374 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/script.js - 304 null text/javascript 41.7528ms
+2026-12-01 22:19:50.439 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-01 22:19:50.439 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/auth.js - null null
+2026-12-01 22:19:50.443 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/_vs/browserLink - null null
+2026-12-01 22:19:50.446 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/_framework/aspnetcore-browser-refresh.js - 200 14929 application/javascript; charset=utf-8 6.9473ms
+2026-12-01 22:19:50.451 +05:30 [INF] The file /auth.js was not modified
+2026-12-01 22:19:50.463 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/auth.js - 304 null text/javascript 24.1748ms
+2026-12-01 22:19:50.635 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/_vs/browserLink - 200 null text/javascript; charset=UTF-8 192.2703ms
+2026-12-01 22:19:50.695 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/favicon.ico - null null
+2026-12-01 22:19:50.967 +05:30 [INF] HTTP GET /favicon.ico responded 404 in 259.3345 ms
+2026-12-01 22:19:50.974 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/favicon.ico - 404 0 null 278.8465ms
+2026-12-01 22:19:50.985 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7185/favicon.ico, Response status code: 404
+2026-12-01 22:20:03.680 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/swagger/swagger-ui.css - null null
+2026-12-01 22:20:03.681 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/swagger/swagger-ui-bundle.js - null null
+2026-12-01 22:20:03.682 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/swagger/index.js - null null
+2026-12-01 22:20:03.681 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/swagger/swagger-ui-standalone-preset.js - null null
+2026-12-01 22:20:03.681 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-01 22:20:03.681 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/swagger/index.css - null null
+2026-12-01 22:20:03.744 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/_framework/aspnetcore-browser-refresh.js - 200 14929 application/javascript; charset=utf-8 61.6544ms
+2026-12-01 22:20:03.786 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/swagger/swagger-ui-bundle.js - 304 null null 105.653ms
+2026-12-01 22:20:03.786 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/swagger/swagger-ui.css - 304 null null 106.0505ms
+2026-12-01 22:20:03.786 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/swagger/swagger-ui-standalone-preset.js - 304 null null 105.7825ms
+2026-12-01 22:20:03.786 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/swagger/index.css - 304 null null 105.8466ms
+2026-12-01 22:20:03.828 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/_vs/browserLink - null null
+2026-12-01 22:20:03.866 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/_vs/browserLink - 200 null text/javascript; charset=UTF-8 38.8957ms
+2026-12-01 22:20:03.939 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/swagger/index.js - 200 null application/javascript;charset=utf-8 256.6206ms
+2026-12-01 22:20:03.993 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/swagger/v1/swagger.json - null null
+2026-12-01 22:20:04.043 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 49.8039ms
+2026-12-01 22:20:58.120 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7185/api/Auth/login - application/json 63
+2026-12-01 22:20:58.176 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.AuthController.Login (CodeMentorAI)'
+2026-12-01 22:20:58.277 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(CodeMentorAI.DTOs.LoginRequest) on controller CodeMentorAI.Controllers.AuthController (CodeMentorAI).
+2026-12-01 22:21:03.716 +05:30 [INF] Executed DbCommand (174ms) [Parameters=[@request_Email='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [s].[StudentId], [s].[CreatedAt], [s].[Email], [s].[EmailChangeTokenExpiresAt], [s].[EmailChangeTokenHash], [s].[EmailVerificationTokenExpiresAt], [s].[EmailVerificationTokenHash], [s].[FullName], [s].[IsEmailVerified], [s].[PasswordHash], [s].[PendingEmail], [s].[TokenVersion]
+FROM [Students] AS [s]
+WHERE [s].[Email] = @request_Email
+2026-12-01 22:21:04.286 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType7`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType8`3[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], CodeMentorAI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-12-01 22:21:04.338 +05:30 [INF] Executed action CodeMentorAI.Controllers.AuthController.Login (CodeMentorAI) in 6049.3836ms
+2026-12-01 22:21:04.343 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.AuthController.Login (CodeMentorAI)'
+2026-12-01 22:21:04.348 +05:30 [INF] HTTP POST /api/Auth/login responded 200 in 6223.1823 ms
+2026-12-01 22:21:04.376 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7185/api/Auth/login - 200 null application/json; charset=utf-8 6256.0505ms
+2026-12-01 22:22:27.717 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7185/api/EmailVerification/request-email-change - application/json 45
+2026-12-01 22:22:27.983 +05:30 [INF] Executed DbCommand (28ms) [Parameters=[@studentId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [s].[TokenVersion]
+FROM [Students] AS [s]
+WHERE [s].[StudentId] = @studentId
+2026-12-01 22:22:28.015 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.EmailVerificationController.RequestEmailChange (CodeMentorAI)'
+2026-12-01 22:22:28.038 +05:30 [INF] Route matched with {action = "RequestEmailChange", controller = "EmailVerification"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] RequestEmailChange(CodeMentorAI.DTOs.ChangeEmailRequest) on controller CodeMentorAI.Controllers.EmailVerificationController (CodeMentorAI).
+2026-12-01 22:22:28.080 +05:30 [INF] Executed DbCommand (6ms) [Parameters=[@studentId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [s].[StudentId], [s].[CreatedAt], [s].[Email], [s].[EmailChangeTokenExpiresAt], [s].[EmailChangeTokenHash], [s].[EmailVerificationTokenExpiresAt], [s].[EmailVerificationTokenHash], [s].[FullName], [s].[IsEmailVerified], [s].[PasswordHash], [s].[PendingEmail], [s].[TokenVersion]
+FROM [Students] AS [s]
+WHERE [s].[StudentId] = @studentId
+2026-12-01 22:22:28.251 +05:30 [INF] Executed DbCommand (54ms) [Parameters=[@studentId='?' (DbType = Int32), @newEmail='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Students] AS [s]
+        WHERE [s].[StudentId] <> @studentId AND LOWER([s].[Email]) = @newEmail) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-12-01 22:22:28.463 +05:30 [INF] Executed DbCommand (32ms) [Parameters=[@p3='?' (DbType = Int32), @p0='?' (DbType = DateTime2), @p1='?' (Size = 4000), @p2='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [Students] SET [EmailChangeTokenExpiresAt] = @p0, [EmailChangeTokenHash] = @p1, [PendingEmail] = @p2
+OUTPUT 1
+WHERE [StudentId] = @p3;
+2026-12-01 22:22:35.558 +05:30 [INF] Email accepted for delivery. Recipient: shyammeenaxyz56@gmail.com
+2026-12-01 22:22:35.564 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-01 22:22:35.573 +05:30 [INF] Executed action CodeMentorAI.Controllers.EmailVerificationController.RequestEmailChange (CodeMentorAI) in 7529.6312ms
+2026-12-01 22:22:35.578 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.EmailVerificationController.RequestEmailChange (CodeMentorAI)'
+2026-12-01 22:22:35.580 +05:30 [INF] HTTP POST /api/EmailVerification/request-email-change responded 200 in 7855.6630 ms
+2026-12-01 22:22:35.583 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7185/api/EmailVerification/request-email-change - 200 null application/json; charset=utf-8 7866.6671ms
+2026-12-01 23:57:54.979 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 23:57:55.177 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 23:57:55.535 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-01 23:57:55.926 +05:30 [INF] Now listening on: https://localhost:7185
+2026-12-01 23:57:55.928 +05:30 [INF] Now listening on: http://localhost:5041
+2026-12-01 23:57:56.031 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-01 23:57:56.034 +05:30 [INF] Hosting environment: Development
+2026-12-01 23:57:56.036 +05:30 [INF] Content root path: C:\Users\gstng\Downloads\C#\WebApplication1\WebApplication1
+2026-12-01 23:58:07.013 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-01 23:58:07.013 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/_vs/browserLink - null null
+2026-12-01 23:58:07.074 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/_framework/aspnetcore-browser-refresh.js - 200 14929 application/javascript; charset=utf-8 107.7352ms
+2026-12-01 23:58:07.260 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/_vs/browserLink - 200 null text/javascript; charset=UTF-8 295.4949ms
+2026-12-01 23:58:17.722 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-01 23:58:17.722 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/_vs/browserLink - null null
+2026-12-01 23:58:17.731 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/_framework/aspnetcore-browser-refresh.js - 200 14929 application/javascript; charset=utf-8 8.8812ms
+2026-12-01 23:58:17.752 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/_vs/browserLink - 200 null text/javascript; charset=UTF-8 30.4743ms
+2026-12-01 23:58:17.865 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7185/swagger/v1/swagger.json - null null
+2026-12-01 23:58:17.947 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7185/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 82.0851ms

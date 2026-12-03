@@ -1,0 +1,116 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script>
+            if (sessionStorage.getItem("accessToken")) {
+                window.location.replace("/");
+            }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeMentorAI - Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="auth-container">
+
+        <div class="auth-card">
+
+            <h1>CodeMentorAI</h1>
+            <p>Your Personal AI Coding Mentor</p>
+
+            <div class="auth-tabs">
+                <button type="button" id="loginTab">
+                    Login
+                </button>
+
+                <button type="button" id="registerTab">
+                    Register
+                </button>
+            </div>
+
+            <!-- LOGIN FORM -->
+            <form id="loginForm">
+
+                <h2>Student Login</h2>
+
+                <label for="loginEmail">Email</label>
+                <input type="email"
+                       id="loginEmail"
+                       placeholder="Enter your email"
+                       required>
+
+                <label for="loginPassword">Password</label>
+                <input type="password"
+                       id="loginPassword"
+                       placeholder="Enter your password"
+                       required>
+
+                <button type="submit">Login</button>
+
+            </form>
+
+            <!-- REGISTRATION FORM -->
+            <form id="registerForm" style="display:none;">
+
+                <h2>Create Student Account</h2>
+
+                <label for="registerName">Full Name</label>
+                <input type="text"
+                       id="registerName"
+                       placeholder="Enter your full name"
+                       required>
+
+                <label for="registerEmail">Email</label>
+                <input type="email"
+                       id="registerEmail"
+                       placeholder="Enter your email"
+                       required>
+
+                <label for="registerPassword">Password</label>
+                <input type="password"
+                       id="registerPassword"
+                       placeholder="Create a password"
+                       required>
+
+                <button type="submit">Register</button>
+
+            </form>
+
+            <div class="forgot-password-container">
+                <a href="#" id="forgotPasswordLink">Forgot Password?</a>
+            </div>
+
+            <form id="forgotPasswordForm" style="display: none;">
+                <h3>Recover Your Account</h3>
+
+                <label for="forgotEmail">Registered Email Address</label>
+                <input type="email"
+                       id="forgotEmail"
+                       placeholder="Enter your registered email"
+                       required>
+
+                <button type="submit" id="forgotPasswordButton">
+                    Send Reset Link
+                </button>
+
+                <button type="button" id="backToLoginButton">
+                    Back to Login
+                </button>
+            </form>
+
+            <p id="forgotPasswordMessage"></p>
+
+
+            <p id="authMessage"></p>
+
+        </div>
+
+    </main>
+
+    <script src="auth.js"></script>
+
+</body>
+</html>

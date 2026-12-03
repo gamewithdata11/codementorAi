@@ -1,0 +1,19 @@
+2026-12-01 22:13:39.113 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:13:39.117 +05:30 [INF] Saved 1 entities to in-memory store.
+2026-12-01 22:13:39.126 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:13:39.120 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:13:39.121 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-01 22:13:39.150 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:13:39.227 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-01 22:13:39.227 +05:30 [INF] Hosting environment: Testing
+2026-12-01 22:13:39.227 +05:30 [INF] Content root path: C:\Users\gstng\Downloads\C#\WebApplication1\WebApplication1
+2026-12-01 22:13:39.235 +05:30 [INF] Route matched with {action = "Resend", controller = "EmailVerification"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Resend(CodeMentorAI.Controllers.ResendVerificationRequest) on controller CodeMentorAI.Controllers.EmailVerificationController (CodeMentorAI).
+2026-12-01 22:13:39.259 +05:30 [INF] Executed action CodeMentorAI.Controllers.EmailVerificationController.Resend (CodeMentorAI) in 23.8187ms
+2026-12-01 22:13:39.339 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost/api/StudentSkills - null null
+2026-12-01 22:13:39.341 +05:30 [WRN] Failed to determine the https port for redirect.
+2026-12-01 22:13:39.344 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(CodeMentorAI.DTOs.LoginRequest) on controller CodeMentorAI.Controllers.AuthController (CodeMentorAI).
+2026-12-01 22:13:39.354 +05:30 [INF] Executing endpoint 'CodeMentorAI.Controllers.StudentSkillsController.GetMySkills (CodeMentorAI)'
+2026-12-01 22:13:39.384 +05:30 [INF] Executed endpoint 'CodeMentorAI.Controllers.StudentSkillsController.GetMySkills (CodeMentorAI)'
+2026-12-01 22:13:39.384 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost/api/StudentSkills - 200 null application/json; charset=utf-8 45.038ms
+2026-12-01 22:13:39.395 +05:30 [INF] Application is shutting down...
+2026-12-01 22:13:39.436 +05:30 [INF] Executed action CodeMentorAI.Controllers.AuthController.Login (CodeMentorAI) in 90.9785ms

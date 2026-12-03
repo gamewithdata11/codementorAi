@@ -1,0 +1,18 @@
+2026-12-01 22:13:39.154 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:13:39.155 +05:30 [INF] HTTP POST /api/EmailVerification/resend responded 200 in 71.8447 ms
+2026-12-01 22:13:39.157 +05:30 [INF] Saved 1 entities to in-memory store.
+2026-12-01 22:13:39.171 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:13:39.232 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:13:39.232 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:13:39.252 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:13:39.232 +05:30 [INF] HTTP POST /api/Dashboard/change-password responded 400 in 57.8749 ms
+2026-12-01 22:13:39.234 +05:30 [INF] User profile is available. Using 'C:\Users\gstng\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-01 22:13:39.237 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-12-01 22:13:39.253 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:13:39.346 +05:30 [INF] CodeMentorAI Serilog application starting
+2026-12-01 22:13:39.351 +05:30 [INF] Executing BadRequestObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-01 22:13:39.366 +05:30 [INF] CodeMentorAI application started successfully
+2026-12-01 22:13:39.404 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-01 22:13:39.404 +05:30 [INF] Hosting environment: Testing
+2026-12-01 22:13:39.404 +05:30 [INF] Content root path: C:\Users\gstng\Downloads\C#\WebApplication1\WebApplication1
+2026-12-01 22:13:39.439 +05:30 [INF] Application is shutting down...
